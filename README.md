@@ -12,6 +12,8 @@ Unofficial English fan translation of **Cyber Knight** (サイバーナイト, P
 | ![Bridge](docs/img/bridge.png) | ![Hangar](docs/img/hangar.png) |
 | ![Battle](docs/img/battle.png) | ![Status](docs/img/status.png) |
 
+**Trailer:** [youtu.be/TpXuGF9H1i8](https://youtu.be/TpXuGF9H1i8)
+
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository
 holds no game data: you need your own dump of the Japanese HuCard.
 
