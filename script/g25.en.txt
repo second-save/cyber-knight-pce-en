@@ -1,0 +1,50 @@
+@25:1
+E <1a 1f>{<10 1f>: What is this? It looks like a machine left behind by the ancient race....}<08><0c>{<10 1f>: All right, let's take it back to the Swordfish.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Obtained the Black Cube!}<08><07 00><1b 01><11 00>
+@25:2
+E <1a 24>{<10 3f>: Somewhere in these ruins there's gotta be treasure the ancient race left behind. That's what we're huntin' for.}<08>
+@25:3
+E <1a 24>{<10 3f>: Old records say the folks of this planet knew what Mentana really is.}<08><0c>{<10 3f>: What's more, they say they had a machine for talkin' to Mentana. If that's true, why, that's one heck of a treasure!}<08>
+@25:4
+E <1a 1e>{<10 3f>: No way, no way! Even if we find the treasure, you folks ain't gettin' any!}<08>
+@25:5
+E <1a 24>{<10 3f>: The folks of this planet had a mighty advanced civilization, but they say a war wiped 'em out tens of thousands of years ago.}<08>
+@25:6
+E <1a 2b>{<10 3f>: Makin' any money?}<08>
+@25:7
+E <1a 1e>{<10 3f>: Aw, this is bad. This ain't no time to be treasure huntin'!}<08>
+@25:8
+E <1a 1e>{<10 3f>: Looks like the Berserkers are huntin' for somethin' in these ruins too.}<08>
+@25:9
+E <1a 1e>{<10 3f>: We ain't handin' no treasure over to the likes of the Berserkers!}<08>
+@25:10
+E <1a 24>{<10 3f>: The Berserkers jumped us outta nowhere! At this rate we're all goners!}<08>
+@25:11
+E <1a 20>{<10 3f>: We're in a real fix! What're we gonna do!}<08>
+@25:12
+E <1a 1e>{<10 3f>: I'm gonna find that treasure and get filthy rich, you bet!}<08>
+@25:13
+E <1a 24>{<10 3f>: Thanks a bunch.}<08><0c>{<10 3f>: Still, if you folks keep leanin' on nothin' but force, you'll get wiped out just like the folks of this planet. Watch yourselves, now.}<08>
+@25:14
+E <1a 1e>{<10 3f>: Phew, now we can get back to treasure huntin' in peace.}<08>
+@25:15
+E <1a 2a>{<10 3f>: Much obliged, as always.}<08>
+@25:16
+E <1a 1e>{<10 3f>: You went and beat the Berserkers for us? Thanks a bunch!}<08>
+@25:17
+E <1a 1f>{<10 2a>: There's a signal coming from this device. It looks like a Berserker communication signal.}<08><1a 1e>{<10 1e>: Let's analyze it with the translator.}<08>
+@25:18
+E <1a 25>{<10 2b>: This seems to be the ship's data bank. If we examine it, we may get hold of some important information.}<08><1a 1e>{<10 1f>: All right, let's take a look.}<08>
+@25:19
+E <1a 25>{<10 1f>: This room looks like a data bank. If we examine it, we might get hold of some important information.}<08>
+@25:20
+E <11 02><1a 1a>{".<06 28>..<06 28>..<06 28>..<06 28>.<06 28>..<06 28>.<06 28>..<06 28>..<06 28>..<06 28><11 00> Mepsid, 1st planet.... 1st Monument... search in progress."}<08><0c>{"Kugel, 2nd planet.... 2nd Monument.... already found.... survey complete.... destroyed so that the clue would not fall into the hands of the organic lifeforms...."}<08><0c>{"Turkings, 4th planet.. 3rd Monument.. apparently found by pirates and hidden deep inside their base.... survey impossible at present.."}<08><0c>{"Foo, 1st planet.... 4th Monument.... apparently buried deep underground.... excavation now under way, using the native Reptants as labor."}<08><0c>{"FH154, 2nd planet... Black Cube not yet found.... it may already have been carried off."}<08><0c>{"The 4 Monuments and the Black Cube... they are the key to unlocking the secret of Mentana.... we must find them before the organic lifeforms do."}<08><0c>{"Search with all our strength.... the organic lifeforms must not get ahead of us.... this is the Queen's command."}<08><0c>{"The whole universe into our hands!.... The Queen is the ruler of the universe!"}<08><1a 25>{<10 1f>: I see, so the pirate base was in the Turkings system!}<08><0c>{<10 1f>: But who is this Queen?<04 3c> And these organic lifeforms... does that mean us....?}<08>
+@25:21
+E <1a 23>{Destroyed the enemy core!}<08>
+@25:22
+E <1a 23>{<10 1f>: This is the enemy's core!}<08>
+@25:23
+E <1a 1f>{<10 1f>: So this is the Black Cube the ancient race left behind!}<08><0c>{<10 1f>: All right, let's take it back to the Swordfish.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Obtained the Black Cube!}<08><07 00><1b 01><11 00>
+@25:24
+E .<06 28>..<06 28>
+@25:25
+E <08><0c>{<10 1f>: All right, let's take it back to the Swordfish.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Obtained the Black Cube!}<08><07 00><1b 01><11 00>

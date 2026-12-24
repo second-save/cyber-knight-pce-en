@@ -1,0 +1,300 @@
+@4:0
+E 
+@4:1
+E Ray Gun
+@4:2
+E LaserRifle
+@4:3
+E Ray Blade
+@4:4
+E PulseLaser
+@4:5
+E HyperLaser
+@4:6
+E Plasma Gun
+@4:7
+E Plas Rifle
+@4:8
+E PlasCannon
+@4:9
+E Heat Gun
+@4:10
+E F. Blaster
+@4:11
+E Nova Flame
+@4:12
+E HandVulcan
+@4:13
+E H. Missile
+@4:14
+E K. Buster
+@4:15
+E S. Blaster
+@4:16
+E Grenade L.
+@4:17
+E Napalm L.
+@4:18
+E Rocket L.
+@4:19
+E Msl Pod S
+@4:20
+E Msl Pod M
+@4:21
+E Msl Pod L
+@4:22
+E Multi-Pod
+@4:23
+E Disintegr.
+@4:24
+E AntiP Beam
+@4:25
+E GammaLaser
+@4:26
+E Nega-Ball
+@4:27
+E MachineGun
+@4:28
+E Imp.Cannon
+@4:29
+E MasherClaw
+@4:30
+E Acid Shot
+@4:31
+E <09 0e><18 c7 2d 21>|<02>
+@4:32
+E <09 0e><18 c7 2d 21>{<02>
+@4:33
+E ---------- --
+@4:34
+E -------------
+@4:35
+E <09 03>
+@4:36
+E 
+@4:37
+E Shd
+@4:38
+E Arm
+@4:39
+E Leg
+@4:40
+E No spare!
+@4:41
+E WaveJammer
+@4:42
+E MHD Field
+@4:43
+E L.Deflect
+@4:44
+E M.Deflect
+@4:45
+E E-Barrier
+@4:46
+E Inertia F.
+@4:47
+E BlackGlobe
+@4:48
+E 
+@4:49
+E 
+@4:50
+E <09 0c>  <02>
+@4:51
+E <09 0c><18 c7 2d 21>|<02>
+@4:52
+E <09 0c><18 c7 2d 21>{<02>
+@4:53
+E <11 01><0b 04 12> Stock<0b 13 05> Pocket <11 00>
+@4:54
+E <11 01><0b 04 12> Stock<0b 11 03> Module   <11 00>
+@4:55
+E <11 01><0b 04 12> Stock<0b 12 05> Module   <11 00>
+@4:56
+E <09 0e><18 dd 2d 13>
+@4:57
+E <09 0b><18 dd 2d 13>
+@4:58
+E 
+@4:59
+E 
+@4:60
+E 
+@4:61
+E 
+@4:62
+E 
+@4:63
+E 
+@4:64
+E 
+@4:65
+E 
+@4:66
+E 
+@4:67
+E 
+@4:68
+E 
+@4:69
+E 
+@4:70
+E 
+@4:71
+E 
+@4:72
+E 
+@4:73
+E 
+@4:74
+E 
+@4:75
+E 
+@4:76
+E 
+@4:77
+E 
+@4:78
+E 
+@4:79
+E 
+@4:80
+E 
+@4:81
+E A pistol firing lasers
+@4:82
+E A rifle firing lasers
+@4:83
+E A blade of laser energy
+@4:84
+E Rapid-fire laser rifle
+@4:85
+E High-power laser cannon
+@4:86
+E Pistol firing hot plasma
+@4:87
+E Rifle firing hot plasma
+@4:88
+E Superhot plasma cannon
+@4:89
+E Compact flamethrower
+@4:90
+E Hydrogen flamethrower
+@4:91
+E Spews fusion flames
+@4:92
+E One-handed machine gun
+@4:93
+E Gun firing small rockets
+@4:94
+E Shocks whatever it hits
+@4:95
+E Fires ultrasonic waves
+@4:96
+E Fires small bombs
+@4:97
+E Fires hot napalm shells
+@4:98
+E Rapid-fire rockets
+@4:99
+E Fires small missiles
+@4:100
+E Fires medium missiles
+@4:101
+E Fires large missiles
+@4:102
+E Fires MIRV missiles
+@4:103
+E Breaks down atoms
+@4:104
+E Antiproton annihilator
+@4:105
+E Fires a gamma-ray laser
+@4:106
+E Erases matter on contact
+@4:107
+E Machine gun
+@4:108
+E Hypervelocity cannon
+@4:109
+E Claws for melee combat
+@4:110
+E Sprays strong acid
+@4:111
+E 
+@4:112
+E Option
+@4:113
+E Field
+@4:114
+E Impact
+@4:115
+E Laser
+@4:116
+E Beam
+@4:117
+E Heat
+@4:118
+E <13 58 28>
+@4:119
+E 
+@4:120
+E 
+@4:121
+E Jams missile guidance
+@4:122
+E Magnetism repels plasma
+@4:123
+E Bends lasers away
+@4:124
+E Reflects lasers
+@4:125
+E Destroys missiles
+@4:126
+E Stops missiles cold
+@4:127
+E Gravity wall blocks all
+@4:128
+E Shoot
+@4:129
+E Melee
+@4:130
+E 
+@4:131
+E Missile hit rate -90%
+@4:132
+E Beam damage -90%
+@4:133
+E Laser hit rate -100%
+@4:134
+E Laser damage -90%
+@4:135
+E Impact damage -50%
+@4:136
+E Impact damage -100%
+@4:137
+E Laser/Beam/Heat -100%
+@4:138
+E 
+@4:139
+E 
+@4:140
+E 
+@4:141
+E 
+@4:142
+E 
+@4:143
+E 
+@4:144
+E 
+@4:145
+E 
+@4:146
+E 
+@4:147
+E 
+@4:148
+E 
+@4:149
+E 

@@ -1,0 +1,30 @@
+@26:1
+E <1a 1b>{<10 1f>: There's the 3rd Monument! Let's record the writing carved on its surface with the video camera.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Recorded it with the video camera!}<08><07 00><1b 01><11 00>
+@26:2
+E <1a 1f>{A mysterious Monument. Something like symbols is carved into it....}<08>
+@26:3
+E <1a 24>{<10 49>: So you had the guts to break into my secret base.}<08><1a 23>{<10 1f>: You're an Earthman too?}<08><19 24>{<10 49>: That's right. A misjump threw me out here 10 years ago.}<08><0c>{<10 49>: I'm no coward like my men! Let's settle this! Get 'em, boys!}<08>
+@26:4
+E <11 02><1b 00><1a 1c><07 01><06 1b>{Defeated the pirate boss.}<08><0c><07 ff><11 00>{The pirates have all surrendered!}<08>
+@26:5
+E <1a 20>{<10 49>: Spare me! I'm just a grunt!}<08>
+@26:6
+E <1a 1e>{<10 49>: Spare me!<04 3c> If it's the Monument you're after, it's on the floor below!}<08>
+@26:7
+E <1a 22><07 01>{<10 49>: Eeek! Have mercy!}<08>
+@26:8
+E <1a 20>{<10 49>: I'm sorryyy! I'll mend my waaays!}<08>
+@26:9
+E <1a 24>{<10 49>: S-stop! That's an old-type nuclear reactor. If it blows, this whole base is wiped out. You won't make it either!}<08>
+@26:10
+E <1a 22>{<10 49>: Please, just spare my life....}<08>
+@26:11
+E <1b 00><1a 1f>{<10 1f>: Mission complete. Returning to the Swordfish.}<08>
+@26:12
+E <1b 00><1a 1e><06 39>{<10 30><06 39>: Swordfish here.}<08><0c>{<10 30>: Please bring that data back to the Swordfish.}<08><1a 23>{<10 1f>: Roger! Returning at once.}<08>
+@26:13
+E <11 02><1b 00><1a 1c><07 01><06 1b>
+@26:14
+E <07 00><1b 01><11 00>
+@26:15
+E <1b 00><1a 1e><06 39>{<10 30><06 39>: Swordfish here.}<08><0c>{<10 30>: Please bring that data back to the Swordfish.}<08><1a 23>{<10 1f>: Roger! Returning at once.}<08>

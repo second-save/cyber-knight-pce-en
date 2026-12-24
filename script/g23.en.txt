@@ -1,0 +1,68 @@
+@23:1
+E <1a 20>{<10 47>: Hyuu...<04 1e> hyuu...<04 1e> hyuuuuuu...}<08>
+@23:2
+E <1a 1e>{<10 47>: Ah, my wife, my children. They are all gone....}<08>
+@23:3
+E <1a 22>{<10 47>: So many lives were lost.}<08>
+@23:4
+E <1a 22>{<10 47>: Are we fated to die out....}<08>
+@23:5
+E <1a 1e>{<10 47>: We can no longer sing the Song of Joy....}<08>
+@23:6
+E <1a 1e>{<10 47>: The demons came down from beyond the sky.}<08>
+@23:7
+E <1a 1e>{<10 47>: The demons hid themselves within the great whirlpool.}<08>
+@23:8
+E <1a 22>{<10 47>: The sea is fouled and the fish are dying.}<08>
+@23:9
+E <1a 1e>{<10 47>: Our kin were hunted down, helpless to resist....}<08>
+@23:10
+E <1a 20>{<10 47>: We await the hour of our end.}<08>
+@23:11
+E <1a 2b>{<10 47>: The song is lost.}<08>
+@23:12
+E <1a 1e>{<10 47>: Ah, I remember. Those peaceful days of long ago....}<08>
+@23:13
+E <1a 1e>{<10 47>: The sea is the source of life. When the sea dies, we die too.}<08>
+@23:14
+E <1a 1e>{<10 47>: Twisted evolution gave birth to twisted life.}<08>
+@23:15
+E <1a 1e>{<10 47>: Has great Mentana forsaken us?}<08>
+@23:16
+E <1a 1e>{<10 47>: The demons are loosing twisted life into the sea.}<08>
+@23:17
+E <1a 2b>{"Oh, the demons have perished!}<08><1a 23>{The twisted life has been driven out!}<08><1a 20>{No more will the sea be fouled.}<08><1a 21>{No more will we be hunted.}<08><1a 1c>{The sea has regained its old stillness.}<08><1a 23>{Our future has returned to us."}<08><1a 2d>{<10 47>: This joy, this hope, let us voice them in song!}<08>
+@23:18
+E <11 06><1b 00><05 16><1a 1c><07 02>REC.<07 4b>                       <07 ff><1b 01><11 00><11 02><1b 00><1a 1c><07 01><06 1b>{Recorded the Song of Joy!}<08><07 00><1b 01><11 00>
+@23:19
+E <1a 22>{<10 47>: Let us fill this sea with new life.}<08>
+@23:20
+E <1a 24>{<10 47>: Great Mentana beyond the sky. Creator of life. We give you thanks!}<08>
+@23:21
+E <1a 1e>{<10 47>: Cast off the tragedy of the past and entrust your hopes to the future.}<08>
+@23:22
+E <1a 1e>{<10 47>: The great sea plays the melody of life....}<08>
+@23:23
+E <1a 22>{<10 47>: Does your life shine bright?}<08>
+@23:24
+E <1a 1e>{<10 47>: A single heart is wider and deeper than the whole universe....}<08>
+@23:25
+E <1a 22>{<10 47>: No one can see a person's fate..}<08>
+@23:26
+E <1a 21>{Destroyed the core! The base has shut down!}<08>
+@23:27
+E <1a 1f>{<10 2b>: This device appears to be a Berserker data bank.}<08><0c>{<10 2b>: Let's send the data to MICA and have her analyze it.<04 1e> MICA, if you would.}<08><1a 1e>{<10 30>: Yes, leave it to me. I will decode it at once.}<08><1b 00><1a 2a><07 0a>...- .-..--. -..<07 ff><1a 1e>{<10 30>: A message has come up! Let's run it through the translator.}<08><1b 01><1a 1a>{"....The spaceship carrying the new weapon has broken off contact. It appears to have crash-landed on the 2nd planet of Merinx...."}<08><0c>{"....Search Hulk at once and recover the new weapon. Before it falls into enemy hands....!"}<08><1a 23>{<10 2b>: Now this is welcome news!}<08>
+@23:28
+E <1a 25>{<10 1f>: This device seems to be a Berserker data bank.}<08><0c>{<10 1f>: I've never seen this type of program. How are we supposed to get the data out....?}<08><0c>{<10 1f>: If only Shine were here.}<08>
+@23:29
+E <1a 23>{<10 1f>: This is the enemy's core!}<08>
+@23:30
+E <1a 25>{<10 1f>: What is this? The room is full of half-built robots and specimens of living creatures.}<08>
+@23:31
+E <1a 2e>{<10 2c>: I get it, this is a cyborg factory! The Berserkers are modifying creatures they captured on planets all over to develop combat cyborgs!}<1c 04>{Most likely the people taken from Farworld and Jance too....}<08>
+@23:32
+E <1a 2e>{<10 2d>: Could the Berserkers be researching cyborgs?}<1c 03>{Do they mean to modify creatures captured on planets all over and build combat cyborgs....?}<08><0c>{<10 2d>: Surely the people taken from Farworld and Jance too....}<08>
+@23:33
+E <19 25>{<10 1f>: This is kind of creepy.}<08>
+@23:34
+E <11 06><1b 00><05 16><1a 1c><07 02>REC.<07 4b>                       <07 ff><1b 01><11 00>

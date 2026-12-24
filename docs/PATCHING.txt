@@ -1,0 +1,16 @@
+Cyber Knight (PC Engine HuCard, Tonkin House / Group SNE, 1990): English translation
+https://github.com/second-save/cyber-knight-pce-en
+
+You need your own dump of the Japanese HuCard, without a header:
+
+  Cyber Knight (Japan).pce  524,288 bytes
+  SHA-1 3a860735700dcf7b5dfd83e63b2a50c715abccb5
+  MD5   dad257d4984635f70580b10f1ae1b75c
+
+1. Apply cyber-knight-en.ips to that file with any IPS patcher (Floating IPS, Lunar IPS,
+   or an online patcher). The patched ROM is 1,048,576 bytes: the patch expands it.
+2. Load the patched ROM. Start a new game or load a clone file from a cold boot;
+   emulator savestates made on the Japanese ROM keep the old text.
+
+If your dump is 524,800 bytes it has a 512-byte copier header: remove it first.
+Hero names can now be 6 letters long. Tested in MAME 0.289.

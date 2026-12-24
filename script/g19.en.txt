@@ -1,0 +1,14 @@
+@19:2
+E <1a 2e>{<10 2b>: This is clearly an artificial object. Its surface is densely carved with symbols. They look like equations of some kind...}<08><0c>{<10 2b>: Judging by the material, there is no doubt it was made with advanced technology...<04 3c> I'll record it with the video camera, just in case.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Recorded it with the video camera!}<08><07 00><1b 01><11 00>
+@19:3
+E <1a 25>{<10 1f>: What the heck is this? The surface is crammed with carvings, like some kind of sutra...}<08><0c>{<10 1f>: Perfect! We've got the video camera, so let's take a souvenir shot.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Recorded it with the video camera!}<08><07 00><1b 01><11 00>
+@19:4
+E <1a 2d><02>{A mysterious Monument. Symbol-like marks are carved into it...}<08>
+@19:5
+E <1a 23>{<10 1f>: So this is the Red Crystal!}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Red Crystal!}<08><07 00><1b 01><11 00>
+@19:6
+E <11 02><1b 00><1a 1c><07 01><06 1b>{Recorded it with the video camera!}<08><07 00><1b 01><11 00>
+@19:7
+E <11 02><1b 00><1a 1c><07 01><06 1b>
+@19:8
+E <07 00><1b 01><11 00>

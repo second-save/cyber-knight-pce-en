@@ -1,0 +1,136 @@
+@2:0
+E 
+@2:1
+E 
+@2:2
+E 
+@2:3
+E  Fight<02> Flee
+@2:4
+E <11 01> Ready?<01> Ok  No<11 00>
+@2:5
+E  Attack<02> Defend<02> Option<02> Equip
+@2:6
+E  Weapon<02> Field
+@2:7
+E 
+@2:8
+E <0b 17 06><10 00><0b 17 07> LP  <18 1b 2d 13><0b 17 0b><10 01><0b 17 0c> LP  <18 1c 2d 13><0b 17 10><10 02><0b 17 11> LP  <18 1d 2d 13><0b 17 08> EP  <18 a8 2d 13><0b 17 0d> EP  <18 a9 2d 13><0b 17 12> EP  <18 aa 2d 13>
+@2:9
+E 
+@2:10
+E 
+@2:11
+E 
+@2:12
+E <0b 17 06><10 00><0b 17 07> LP  <18 1b 2d 13>
+@2:13
+E <0b 17 0b><10 01><0b 17 0c> LP  <18 1c 2d 13>
+@2:14
+E <0b 17 10><10 02><0b 17 11> LP  <18 1d 2d 13>
+@2:15
+E <0b 17 08> EP  <18 a8 2d 13>
+@2:16
+E <0b 17 0d> EP  <18 a9 2d 13>
+@2:17
+E <0b 17 12> EP  <18 aa 2d 13>
+@2:18
+E <14 05 1b>
+@2:19
+E <10 ff> gained <17> points.
+@2:20
+E <06 1b><10 ff>: Combat Lv <18 dd 2d 00>!
+@2:21
+E <06 1b><10 ff>: Mech Lv <18 dd 2d 00>!
+@2:22
+E <06 1b><10 ff>: Medic Lv <18 dd 2d 00>!
+@2:23
+E <06 1b><10 ff>: Science Lv <18 dd 2d 00>!
+@2:24
+E 
+@2:25
+E 
+@2:26
+E <0b 12 ff><10 ff><09 1c>
+@2:27
+E <0d 07><0e 02><10 ff>
+@2:28
+E  vs <10 ff>
+@2:29
+E 
+@2:30
+E 
+@2:31
+E 
+@2:32
+E 
+@2:33
+E <0b 02 1a><09 1c><0b 02 18><09 1c><0b 02 16><10 00><09 1c><0d eb>
+@2:34
+E <0b 02 1a><09 1c><0b 02 18><10 01><09 1c><0d eb>
+@2:35
+E <0b 02 1a><10 02><09 1c><0d eb>
+@2:36
+E <0b 09 ff>Atk
+@2:37
+E <0b 09 ff>Def
+@2:38
+E <0b 09 ff>Opt
+@2:39
+E <0b 09 ff>Fld
+@2:40
+E <0b 02 18>Dmg:<18 c4 2d 00> <10 ff>
+@2:41
+E <0b 0e 17>Dmg:<18 db 2d 00> <10 ff>
+@2:42
+E <0b 0e 19>Dmg:<18 dc 2d 00> <10 ff>
+@2:43
+E <10 30>: Enemy contact!!<03>  Scanning.
+@2:44
+E <10 30>: Enemy scan report
+@2:45
+E <03>Code: <10 ff> x <18 c5 2d 00><09 1a>
+@2:46
+E <11 0e><0c><06 39><04 0a><06 39><04 0a><06 39><04 0a><0e 02><0d 05>MICA message!!<04 1e><0c><06 39><04 0a><06 39><04 0a><06 39><04 0a><0e 02><0d 05>MICA message!!<04 3c><0c><11 00>
+@2:47
+E <0b 02 18> <10 ff> defeated!
+@2:48
+E <0b 08 17> <10 ff> has died!
+@2:49
+E <0b 08 19> <10 ff> was destroyed!
+@2:50
+E 
+@2:51
+E <11 04><03><10 00>'s team wiped out!<1c 02><0c><02><10 00>'s mission failed..<1c 04><11 00>
+@2:52
+E <11 02><03>Enemy unit wiped out!<1c 02><11 00>
+@2:53
+E It's past 5, so they left.
+@2:54
+E <03><10 1f>: OK! Home to bed!!<1c 02>
+@2:55
+E <03><10 28>'s team can't escape!!
+@2:56
+E <10 ff> fled in fear.
+@2:57
+E 
+@2:58
+E 
+@2:59
+E <11 01><0b 05 04> Wreck <0b 13 05> Carrier <11 00>
+@2:60
+E Loot from <10 ff>:<02>
+@2:61
+E  <14 03 ff><09 0a><02>
+@2:62
+E <02><0d 02><10 ff>: target is dead!<02>
+@2:63
+E <03><10 ff> can't attack!<02>
+@2:64
+E <03><10 ff> has no weapon!<02>
+@2:65
+E <03><10 ff> missed!<02>
+@2:66
+E <0d 03><0e 02><10 ff> raised a Field.<02>
+@2:67
+E <03><10 ff> is defending.<02>

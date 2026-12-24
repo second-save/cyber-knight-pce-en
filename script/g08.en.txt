@@ -1,0 +1,188 @@
+@8:1
+E <1a 80>
+@8:2
+E <08>
+@8:4
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A giant command-type Berserker. It is the core of this ship.}
+@8:5
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A large command type. It looks tough.}
+@8:6
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A large artillery machine.}
+@8:7
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A small work machine.}
+@8:8
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A small infantry machine.}
+@8:9
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A large transport machine.}
+@8:10
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>Life signs detected. It is a cyborg, a rebuilt human.}
+@8:11
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>A kamikaze weapon with a bomb built in.}
+@8:12
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A small scout machine.}
+@8:13
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A large flying bomber machine.}
+@8:14
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>It appears to be a machine modeled on a living creature.}
+@8:15
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A construction work machine.}
+@8:16
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>A machine built for melee combat.}
+@8:17
+E {<10 30>: Composition scan<0d 01 7d> <0f><03>A gaseous life form. Its main components are methane and ammonia.}
+@8:18
+E {<10 30>: Composition scan<0d 01 7d> <0f><03>A high-temperature plasma life form.}
+@8:19
+E {<10 30>: Composition scan<0d 01 7d> <0f><03>A giant insect. It is covered in a hard shell.}
+@8:20
+E {<10 30>: Composition scan<0d 01 7d> <0f><03>A silicon life form. Its body is made of the same stuff as rock.}
+@8:21
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>A primitive life form resembling an amoeba.}
+@8:22
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>A creature native to this planet.}
+@8:23
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>A large reptile resembling a dinosaur.}
+@8:24
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>A reptilian higher life form. It seems to be a minion of the Berserkers.}
+@8:25
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>A space pirate.}
+@8:26
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>Unable to analyze its abilities!}
+@8:27
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>Not much of an enemy, is it...}
+@8:28
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>MICA messages are still in TEST. Trust them and you'll be sorry!}
+@8:29
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>The enemy has powerful weapons.}
+@8:30
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>The enemy is equipped with a powerful Field.}
+@8:31
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>MICA messages are still in TEST. Trust them and you'll be sorry!}
+@8:32
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>Big as it is, it seems to be slow.}
+@8:33
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>It seems to be a rather nimble enemy.}
+@8:34
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>It seems to be quite a tough enemy.}
+@8:35
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>MICA messages are still in TEST. Trust them and you'll be sorry!}
+@8:36
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>It appears to be the boss here.}
+@8:37
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>There are no humans aboard.}
+@8:38
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>The enemy seems to breathe fire.}
+@8:39
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>It seems to be a machine that patrols this area.}
+@8:40
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>Its inner mechanisms seem to have gone haywire.}
+@8:41
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>It seems to be prowling around inside this base.}
+@8:42
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>An underwater machine.}
+@8:43
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>It means to ram us!}
+@8:44
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>Beware of Laser attacks.}
+@8:45
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>Beware of Beam attacks.}
+@8:46
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>Beware of Heat attacks.}
+@8:47
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>Beware of Impact attacks.}
+@8:48
+E {<10 30>: Composition scan<0d 01 7d> <0f><03>It may be the whales' favorite food.}
+@8:60
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Engage in melee combat.}
+@8:61
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Do not let it draw you into melee.}
+@8:62
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Concentrate your attacks.}
+@8:63
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Attack them one by one.}
+@8:64
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>You should use an Option.}
+@8:65
+E {<10 30>: Tactics<0d 01 7d> <0f><03>It might be better to flee.}
+@8:66
+E {<10 30>: Tactics<0d 01 7d> <0f><03>I think you can win whatever you do.}
+@8:67
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>I think Laser weapons will be effective.}
+@8:68
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>I think Beam weapons will be effective.}
+@8:69
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>I think Heat weapons will be effective.}
+@8:70
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>I think Impact weapons will be effective.}
+@8:71
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>Laser weapons have no effect!}
+@8:72
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>Beam weapons have no effect!}
+@8:73
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>Heat weapons have no effect!}
+@8:74
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>Impact weapons have no effect!}
+@8:75
+E {<10 30>: Tactics<0d 01 7d> <0f><03>...I don't know how you should fight this...}
+@8:76
+E {<10 30>: Tactics<0d 01 7d> <0f><03><07 0a>..........<07 01> Fiiight!!}
+@8:77
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Let's finish off small fry like this quickly.}
+@8:78
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Fight with all your might.}
+@8:79
+E {<10 30>: Tactics<0d 01 7d> <0f><03>Engage in a shooting fight.}
+@8:100
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>Message from the cook: Tonight's dinner is the best ever.}
+@8:101
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>I do wish we could go back to Earth soon.}
+@8:102
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>Message from the doctor: Don't count on my skills too much.}
+@8:103
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Even I make mistakes sometimes.}
+@8:104
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>I envy you for having a body that can be hurt.}
+@8:105
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Message from the mechanic: Bring the Module back, if nothing else!}
+@8:106
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>Message from the boss: Get back to Earth and there's a fat bonus in it.}
+@8:107
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>Message from the doctor: Your clones are all ready.}
+@8:108
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Are you really giving it your all?!}
+@8:109
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Can you keep fighting 24 hours a day?}
+@8:110
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>All right, let's go home and sleep!}
+@8:111
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Shall I call a wizard?}
+@8:112
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>"To think you would die... how pathetic..." Oh?! You have not lost yet, I see.}
+@8:113
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Let's go all out!}
+@8:114
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Value your lives!!}
+@8:115
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Options are expensive weapons. Let's use them sparingly.}
+@8:116
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>Message from the cook: That one's going to be tomorrow's steak!}
+@8:120
+E {<10 30>: Structure scan<0d 01 7d> <0f><03>}
+@8:121
+E {<10 30>: Ability scan<0d 01 7d> <0f><03>}
+@8:122
+E {<10 30>: Weapon scan<0d 01 7d> <0f><03>}
+@8:123
+E {<10 30>: Composition scan<0d 01 7d> <0f><03>}
+@8:124
+E {<10 30>: Behavior scan<0d 01 7d> <0f><03>}
+@8:125
+E {<10 30>: Thought scan<0d 01 7d> <0f><03>}
+@8:126
+E {<10 30>: Tactics<0d 01 7d> <0f><03>}
+@8:127
+E {<10 30>: Attack advice<0d 01 7d> <0f><03>}
+@8:128
+E {<10 30>: Routine call<0d 01 7d> <10 00><03>}
+@8:129
+E {<10 30>: Urgent call<0d 01 7d> <10 00><03>}

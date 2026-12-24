@@ -1,0 +1,160 @@
+@3:0
+E 
+@3:1
+E Bigfoot
+@3:2
+E Sasquatch
+@3:3
+E Wendigo
+@3:4
+E Mandrake
+@3:5
+E Alraune
+@3:6
+E Salamander
+@3:7
+E Tatzelwurm
+@3:8
+E Night-gaunt
+@3:9
+E Dullahan
+@3:10
+E Harpy
+@3:11
+E Yuwoki
+@3:12
+E Simurgh
+@3:13
+E Gremlin
+@3:14
+E Fifinella
+@3:15
+E Spandule
+@3:16
+E Jabberwock
+@3:17
+E Catoblepas
+@3:18
+E Gancanagh
+@3:19
+E Sheoque
+@3:20
+E Merrow
+@3:21
+E Leanan Sidhe
+@3:22
+E Banshee
+@3:23
+E Zaratan
+@3:24
+E Bahamut
+@3:25
+E Scylla
+@3:26
+E Typhon
+@3:27
+E Minaton
+@3:28
+E Gorgon
+@3:29
+E Fear Gorta
+@3:30
+E Fear Dearg
+@3:31
+E Ganesha
+@3:32
+E Chaugnar
+@3:33
+E Brownie
+@3:34
+E Cluricaun
+@3:35
+E Leprechaun
+@3:36
+E Rakshasa
+@3:37
+E Juggernaut
+@3:38
+E Kraken
+@3:39
+E Ghatanothoa
+@3:40
+E BerserkQueen
+@3:41
+E Gizmo
+@3:42
+E Wisp
+@3:43
+E Blue Wisp
+@3:44
+E Sand Crawler
+@3:45
+E Rock Crawler
+@3:46
+E Pyroworm
+@3:47
+E Blob
+@3:48
+E Silicony
+@3:49
+E Devil Eye
+@3:50
+E Evil Eye
+@3:51
+E Quadceratops
+@3:52
+E Megaceratops
+@3:53
+E Daimosaurus
+@3:54
+E Arachnosaur
+@3:55
+E Rept. Scout
+@3:56
+E Rept. Reaver
+@3:57
+E Rept. Royal
+@3:58
+E PirateGunner
+@3:59
+E Pirate Head
+@3:60
+E Pirate King
+@3:61
+E 
+@3:62
+E 
+@3:63
+E 
+@3:64
+E 
+@3:65
+E 
+@3:66
+E 
+@3:67
+E 
+@3:68
+E 
+@3:69
+E 
+@3:70
+E 
+@3:71
+E A
+@3:72
+E B
+@3:73
+E C
+@3:74
+E D
+@3:75
+E E
+@3:76
+E F
+@3:77
+E G
+@3:78
+E H
+@3:79
+E I

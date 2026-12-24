@@ -1,0 +1,93 @@
+@G:28
+@28:1
+E <1a 20>{<10 4b>: You lot! Friend or foe?!}<08>
+@28:2
+E <1a 1e>{<10 4b>: What, ye ain't robots? Then don't go 'round lookin' like 'em!}<08>
+@28:3
+E <1a 22>{<10 4b>: I'll blast 'em full o' holes!}<08>
+@28:4
+E <1a 22>{<10 4b>: We fight to the bitter end!}<08>
+@28:5
+E <1a 22>{<10 4b>: Them robots... I'll never forgive 'em!}<08>
+@28:6
+E <1a 20>{<10 4b>: Mamaaa! I'm scared!}<08>
+@28:7
+E <1a 2a>{<10 4b>: The enemy's strong!}<08>
+@28:8
+E <1a 1e>{<10 4b>: The enemy's control center is inside that dome!}<08>
+@28:9
+E <1a 22>{<10 4b>: Glory to Gordic<07 10>....}<08>
+@28:10
+E <1a 22>{<10 4b>: <07 0c>I'm done for....}<08>
+@28:11
+E <1a 22>{<10 4b>: Come back to this planet again!}<08>
+@28:12
+E <1a 22>{<10 4b>: Ye're heroes, ye are!}<08>
+@28:13
+E <1a 20>{<10 4b>: Wa<04 1e>ha<04 14>ha<04 14>ha<04 14>ha<04 14>ha!<04 3c> We won!}<08>
+@28:14
+E <1a 28>{<10 4b>: We did it!}<08>
+@28:15
+E <1a 2b>{<10 4b>: We're comrades now!}<08>
+@28:16
+E <1a 22>{<10 4b>: I've had my fill o' fightin'.}<08>
+@28:17
+E <1a 1e>{<10 4b>: Will this truly bring us peace, I wonder?}<08>
+@28:18
+E <1a 2a>{<10 4b>: Well done!}<08>
+@28:19
+E <1a 20>{<10 4b>: Can't believe I'm still alive.}<08>
+@28:20
+E <1a 22>{<10 4b>: Phew, we're saved.}<08>
+@28:21
+E <1a 22>{<10 4c>: Our army's hard pressed!}<08>
+@28:22
+E <1a 1e>{<10 4c>: There's no such word as defeat in the Gordic dictionary!}<08>
+@28:23
+E <1a 1e>{<10 4c>: Seems they're after this planet's industrial might.}<08>
+@28:24
+E <1a 1e>{<10 4c>: Ye came from another star to reinforce us?<04 1e> Much obliged!}<08>
+@28:25
+E <1a 1e>{<10 4c>: The invaders are buildin' three domes around this town.}<08>
+@28:26
+E <1a 1e>{<10 4c>: Seems the control signal for them robots is comin' from somewhere....}<08>
+@28:27
+E <1a 22>{<10 4c>: We've got to smash them domes.}<08>
+@28:28
+E <1a 1e>{<10 4c>: The whole town's crawlin' with them combat robots!}<08>
+@28:29
+E <1a 1e>{<10 4c>: Damn Berserkers! We'll have our revenge, mark my words!}<08>
+@28:30
+E <1a 22>{<10 4c>: Death to the Berserkers!}<08>
+@28:31
+E <1a 1e>{<10 4c>: Our Gordic army's readyin' the space fleet to sortie, too.}<08>
+@28:32
+E <1a 1e>{<10 4c>: We drove off the invaders, but we can't rest easy yet!}<08>
+@28:33
+E <1a 24>{<10 4c>: The great Mentana might know about the Berserkers. But where in blazes is Mentana..}<08>
+@28:34
+E <1a 1e>{<10 4c>: This time we go to them and crush the Berserkers!}<08>
+@28:35
+E <1a 1e>{<10 4c>: The Berserkers' main force must still be lurkin' somewhere out in space!}<08>
+@28:36
+E <1a 22>{<10 4c>: We're grateful to ye!}<08>
+@28:37
+E <1a 20><10 4c>: Gordic<03><0d 04>banzai!<08>
+@28:38
+E <1a 24>{<10 4d>: Good of ye to come!}<08><0c>{<10 4d>: This planet's in a terrible pinch! The combat robots broke through our defense line and got into the town!}<08><0c>{<10 4d>: They're slaughterin' citizens left and right. We've got to drive 'em off, whatever it takes!}<08><0c>{<10 4d>: If ye're creatures with red blood in yer veins like us, lend us a hand!}<08>
+@28:39
+E <1a 24>{<10 4d>: Well done!}<08><0c>{<10 4d>: Thanks to ye brave warriors, the peace of this planet's been kept. Ye must have a medal!}<08><1a 23>{<10 1f>: We don't need any medals.}<08><19 24>{<10 4d>: Oho, modest, eh? Still, what galls me is that Xanter lot!}<08><19 23>{<10 1f>: Xanter?}<08><19 24>{<10 4d>: There's folk livin' on the 6th planet. Looks like a barren rock, but they all live underground.}<08><0c>{<10 4d>: We called on that Xanter lot to fight the Berserkers alongside us, and they had the gall to say it was none o' their business!}<08><0c>{<10 4d>: For all their high civilization, they're cowards, every last one!}<08>
+@28:40
+E <1a 2e>{<10 4d>: Our Gordic space fleet can sortie any time! If we only knew where the enemy's main force was, we'd pound 'em flat....}<08><0c>{<10 4d>: We're fixin' to buy new weapons from the Traders, too. We mean to give our all to wipe out the Berserkers! If ye ever need our strength, call on us any time!}<08>
+@28:41
+E <1a 24>{<10 4d>: Oho, ye spoke with the great Mentana?<04 1e> <07 01>That's amazin'!<07 ff><04 1e> I was sure it was only a legend.}<08><0c>{<10 4d>: What?<04 1e> The Berserkers' main force is hidin' in the dark nebula? So that's it!}<08><0c>{<10 4d>: Right! Gordic space fleet, all ships, sortie!}<08><0c>{<10 4d>: We'll crush the Berserkers in the dark nebula!}<08>
+@28:42
+E <1a 2e>{<10 4d>: Wahaha, a grand victory!<04 1e> The Gordic army's the mightiest in the universe! At this rate we'll conquer the galaxy one day!}<08><1a 25>{<10 1f>: With respect, Commander, those who rely on force get paid back in kind sooner or later.}<08><19 2e><10 4d>: Nonsense!<03><0d 05>Might is right!<03><0d 0d>Wahaha!<08>
+@28:43
+E <1a 1c>{Defeated the enemy and destroyed the control center.}<08><0c>{The battle is won!}<08>
+@28:44
+E <1a 21>{<10 1f>: This doesn't seem to be the control center.}<08>
+@28:45
+E <1a 23>{<10 1f>: This is the control center!}<08>
+@28:46
+E <1a 24>{<10 4d>: Right! The decisive battle's here at last! The new weapons are all in and we're fully ready.}<08><0c>{<10 4d>: What?<04 1e> Ye haven't bought the new weapon yet?<04 1e> That won't do. Ye can't join the battle like that!}<08>

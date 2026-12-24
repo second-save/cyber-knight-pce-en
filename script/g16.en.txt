@@ -1,0 +1,142 @@
+@16:1
+E <1a 4f>{<10 30>: Surface temperature over 1000 C. A small planet covered in lava.}<08>
+@16:2
+E <1a 4f>{<10 30>: A small planet. The surface is scorching hot, with no atmosphere and no water.}<08>
+@16:3
+E <1a 4d>{<10 30>: A hot planet shrouded in a toxic atmosphere.}<08>
+@16:4
+E <1a 4d>{<10 30>: A planet covered by ocean. There is nowhere to land.}<08>
+@16:5
+E <1a 4f>{<10 30>: A planet about the size of Earth. However, there is no life and no oxygen.}<08>
+@16:6
+E <1a 4f>{<10 30>: A planet covered in desert. It seems only primitive plants exist here.}<08>
+@16:7
+E <1a 4d>{<10 30>: An asteroid. It has no atmosphere.}<08>
+@16:8
+E <1a 4d>{<10 30>: A large gas planet. The atmosphere is hydrogen and helium.}<08>
+@16:9
+E <1a 4d>{<10 30>: A mid-sized gas planet. It has rings made of ice particles.}<08>
+@16:10
+E <1a 4c>{<10 30>: A small, cold gas planet.}<08>
+@16:11
+E <1a 4d>{<10 30>: Being far from its sun, this planet is covered in ice.}<08>
+@16:16
+E <1a 48>{<10 30>: It is dangerous to go any closer.}<08>
+@16:17
+E <1a 48>{<10 30>: There is no place to land.}<08>
+@16:18
+E <1a 48>{<10 30>: There is no land, so we cannot touch down.}<08>
+@16:19
+E <1a 48>{<10 30>: There is no reason to land.}<08>
+@16:20
+E <1a 48>{<10 30>: Landing on this planet is impossible.}<08>
+@16:21
+E <1a 51>{<10 30>: A planet much like Earth. The air is oxygen, nitrogen and so on, and is breathable. 60 percent of the surface is ocean, and forests and grasslands spread across the continents.}<08><0c>{<10 30>: There is a small city in the northern hemisphere, with readings of life forms that appear to be human.}<08>
+@16:22
+E <1b 01><1a 4e>{<10 2d>: A green world... it's beautiful.}<08><1a 52>{<10 29>: So there are aliens on this planet?}<08><1b 02><1a 53>{<10 2b>: No, from orbital observation they seem to be humans, the same as us.}<08><1a 52>{<10 2c>: Humans, way out here? I can't believe it.}<08><1b 01><1a 55>{<10 2a>: They may be descendants of a shipwrecked starship crew. Maybe they were flung here by a misjump, just like us...}<08><1b 01><1a 52>{<10 2c>: Either way, we're in luck.}<08><0c>{<10 2c>: They might help us repair the Jump Generator.}<08><19 53>{<10 2b>: I wouldn't count on it. Their civilization seems to be at about the level of 20th century Earth.}<08><1a 4e>{<10 2a>: I'd like to go down and see for ourselves.}<08>
+@16:23
+E <11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00><03>{"Metal dome detected in the southern hemisphere. It appears to be still under construction."}<08>
+@16:24
+E <1b 00><1a 4e>{<10 29>: A dome, you say?}<08><1a 53>{<10 2b>: Yes. It doesn't seem to have been built by the humans of this planet.}<08><1a 52>{<10 2a>: Could it be connected to the mysterious robots the President spoke of?}<08><1a 57>{<10 28>: We may need to look into it.}<08>
+@16:25
+E <1a 53>{<10 2a>: But with the Jump Generator broken, we can't go anywhere.}<08>
+@16:26
+E <1b 00><1a 55>{<10 2a>: That's it!<04 3c> Remember what that professor said? In the forest north of that town lies the wreck of the emigrant ship Europa.}<08><1a 53>{<10 2c>: There might still be a Monopole Coil left inside it!}<08><1a 52>{<10 29>: But that ship's 250 years old. Won't it be rusted through?}<08><19 53>{<10 2c>: We won't know until we look.}<08>
+@16:27
+E <1a 52>{<10 2c>: Jump Generator repairs complete. We can Jump anytime.}<08>
+@16:28
+E <1a 51>{<10 30>: An asteroid. It has no atmosphere. There is an artificial dome on the surface, and radio waves of every wavelength are flying about. An advanced technology appears to exist here.}<08>
+@16:29
+E <1b 01><1a 53>{<10 29>: Looks like real aliens this time!}<08><1a 54>{<10 2b>: And a race more advanced than us humans, it seems. We must make contact carefully...}<08><1a 48>{<10 28>: Can you decipher the signals?}<08><19 54>{<10 2b>: Incomprehensible words are flying back and forth. It may be small, but it seems to be a lively world.}<08><19 53>{<10 29>: Think they'll roll out the welcome mat for us?}<08>
+@16:30
+E <1a 51>{<10 30>: A hot planet shrouded in a toxic atmosphere. Humidity is high and the whole planet is covered in swamp. Primitive life seems to exist, but there is no sign of civilization.}<08>
+@16:31
+E <1a 48>{<10 28>: Scan it in more detail.}<08><19 51>{<10 30>: Understood.}<03>A51-23X<0d f9>A48-61X<0d f9>B50-03X<0d f9>A81-27Y<0d f9>A51-23X<0d f9>A48-61X<0d f9>B50-03X<0d f9>A81-27Y<0d f9>A51-23X<0d f9>A48-61X<0d f9>B50-03X<0d f9>A81-27Y<0d f9>B05-Y19 = m%tri<02>{<10 30>: A detailed scan of the surface has found a Monument about 5 meters tall that appears to be artificial.}<08>
+@16:32
+E <1b 00><1a 48>{<10 28>: Can't it be repaired?}<08><1a 54>{<10 2c>: The Monopole Coil at the heart of the Generator is broken. We have no spare parts, either.}<08><1a 4c>{<10 29>: We'll have to get one somewhere...}<08>
+@16:33
+E <1a 51>{<10 30>: Being far from its sun, this planet is covered in ice. The atmosphere is hydrogen and helium. Surface temperature is minus 200 C.}<08><0c>{<10 30>: Dome detected on the planet's surface. It seems to be a city, but there is no sign of activity.}<08><0c><11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00>{<10 30>: Warning! Warning! Gravitational anomaly around the planet! Please be careful!}<08>
+@16:34
+E <1b 00><1a 48>{<10 28>: What's causing the gravitational anomaly?}<08><1a 50>{<10 2b>: A micro black hole with a mass of 1000 trillion tons and a diameter of 30 angstroms is orbiting the planet. It appears to have been made artificially.}<08><19 48>{<10 28>: Artificial, you say?}<08><19 50>{<10 2b>: Micro black holes of this size do not exist in nature.}<08><1a 54>{<10 29>: I don't get the hard stuff, but anyway, it means there's some amazing civilization out there that can whip up a black hole.}<08>
+@16:35
+E <1a 51>{<10 30>: The ice is melting rapidly, and little by little the greenery is coming back to life.}<08><0c>{<10 30>: The micro black hole, controlled by the Black Globe, is drawing in hydrogen from the atmosphere and compressing it, causing a nuclear fusion reaction. Its light and heat are warming the planet and melting the ice.}<08><1b 00><1a 4e>{<10 2a>: The sleeping planet has come back to life!}<08><1a 52>{<10 29>: Yeah, we saved this world!}<08>
+@16:36
+E <1a 51>{<10 30>: A planet much like Earth. Atmosphere, temperature and gravity are all suited to human life.}<08><0c>{<10 30>: The continents are covered in deep jungle, an environment close to Earth tens of millions of years ago.}<08><0c>{<10 30>: Metal reading in the jungle. It appears to be the wreck of a small spacecraft.}<08>
+@16:37
+E <1b 00><1a 4e>{<10 2a>: I wonder if those people are all right?}<08><1a 52>{<10 29>: Aw, they'll be fine. They were a cheerful, tough bunch!}<08><1a 56>{<10 2d>: In a few hundred more years, civilization may be born even on this primitive world...}<08>
+@16:38
+E <1a 51>{<10 30>: Surface temperature over 800 C. A small planet covered in lava. If you go down, please be careful. Because of the heat, extended activity is dangerous!}<08>
+@16:39
+E <1a 51>{<10 30>: A planet covered by ocean. There are only a few islands. It resembles Earth before life came up onto land. A great many organisms seem to live in the sea.}<08>
+@16:40
+E <1a 51>{<10 30>: A hot planet shrouded in a toxic atmosphere.}<03>{Gravity ..... 3.3G<03>Temp ........ 300 C+<03>Atmosphere .. CO2}<08><0c>{<10 30>: It is wrapped in clouds of concentrated sulfuric acid, like Venus. Staying long risks corroding metal. It would be best to avoid landing.}<08>
+@16:41
+E <1a 51>{<10 30>: A planet covered in desert. It seems only primitive plants exist here.}<08>
+@16:42
+E <03>{"Atmosphere, temperature and gravity all resemble Earth, but the land is terribly devastated."}<08><1a 4a>{<10 2b>: There is what looks like the ruins of a city. Perhaps there was a great disaster or a nuclear war in the past.}<08>
+@16:43
+E <0c><11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00>{<10 30>: Receiving a distress signal! It is in the Trader language. Running it through the translator.}<08><1a 49>{"Somebody help us! The Berserkers got us pinned down good!"}<08><1b 00><1a 53>{<10 2d>: Did they come treasure hunting and get attacked by the Berserkers?}<08><1a 52>{<10 30>: Another signal is coming in. It appears to be a Berserker transmission.}<08><1a 4a>{"The Black Cube must be in the ruins of this planet. Hurry and find it before the other races get ahead of us....."}<08><1a 4e>{<10 2a>: This is serious trouble!}<08><19 53>{<10 2b>: In any case, let's go down to the ruins!}<08>
+@16:44
+E <1a 4f>{<10 30>: A planet covered in desert. It seems only primitive plants exist here.}<08>
+@16:45
+E <0c><11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00>{<10 30>: An unidentified spacecraft is approaching the planet. It is neither Berserker nor Trader.}<08><1a 48>{<10 29>: Could that be...}<08><1a 4e>{<10 2a>: It's a pirate ship!}<08><1b 02><19 4f>{<10 30>: The pirate ship has entered the planet's atmosphere. It seems to be landing in a valley.}<08><1a 54>{<10 2b>: Commander! Metal and energy readings at the pirate ship's landing site...!}<08><1a 48>{<10 28>: Yes. That must be the pirates' base.}<08>
+@16:46
+E <1a 4f>{<10 30>: It is a vacuum, not an environment where life can exist. However, the entire planet is covered in metal and machinery.}<08>
+@16:47
+E <1a 4b>{<10 2b>: Incredible!<04 1e> The whole planet is like one gigantic factory. Countless robots are at work, but I see no sign of living things.}<08><1a 52>{<10 29>: Commander, could this planet be the Berserkers' home base?}<08><1a 4e>{<10 2a>: If it is, going down is dangerous!}<08>
+@16:48
+E <1a 4f>{<10 30>: Atmosphere and temperature both closely resemble Earth. Civilization appears to be well developed, too.}<08>
+@16:49
+E <0c>{<10 30>: Explosions and fires confirmed. A large-scale battle seems to be under way inside the city.}<08><1b 00><1a 54>{<10 2b>: Commander, it's the Berserkers! The people of this planet are fighting a huge Berserker army!}<08><1a 53>{<10 29>: <07 02>Damn it!<04 1e> Those Berserker scum!<04 1e> <07 ff>Commander, let's give them a hand!}<08>
+@16:50
+E <1a 4f>{<10 30>: A planet covered in desert. It seems only primitive plants exist here.}<08>
+@16:51
+E <1a 4d>{<10 30>: Being far from its sun, this planet is covered in ice.}<08>
+@16:52
+E <1b 01><1a 4a>{<10 28>: According to the Gordic, there should be inhabitants on this planet. Survey it in more detail.}<08><1a 50>A51-23X<0d f9>A48-61X<0d f9>B50-03X<0d f9>A81-27Y<0d f9>B00-81X = d%hea<11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00><02>{<10 2b>: Found it. There is a large cave at the planet's north pole, with a heat source inside. It is not a volcano or a hot spring.}<08><19 4a>{<10 28>: Just as I thought!}<08>
+@16:53
+E <1a 4d>{<10 30>: The whole planet is covered in a thick soup of organic matter.}<08>
+@16:54
+E <1b 00><1a 52>{<10 2a>: I can't believe it. This whole planet is one huge living creature...}<08><1a 57>{<10 28>: Vind, stand by on the communicator.}<08><0c>{<10 28>: Transmit toward the sea at maximum power.}<08><19 57>{<10 28>: <11 02><06 23>Planet Slaure, <06 23>please respond. <06 23>Planet Slaure<06 23>...}<08><1a 4e><11 00>{<10 29>: No answer. Guess it's no use after all...}<08><1a 53>{<10 2b>: Commander, there's a change on the planet's surface...}<08><0c>{<10 2b>: An island is forming in the sea!}<08><19 57>{<10 28>: What!}<08><1a 54>{<10 2d>: I can't believe it. It's a green island! Trees and grass are growing, and there are even buildings!}<08><1b 01><19 4e>{<10 29>: Is it telling us to come on down?}<08>
+@16:55
+E <1a 4f>{<10 30>: A dark nebula. A place where gas is gathering and new stars are being born.}<08>
+@16:56
+E <1b 00><11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00><1a 4b>{<10 2b>: Commander, I've picked up readings inside the gas cloud that look like a great many Berserker ships! It's just as Mentana said!}<08><1a 4c>{<10 28>: How many enemies?}<08><19 4b>{<10 2b>: About 800 of battleship class....<04 1e> 2000 of small class....<04 1e> And at the center there is a gigantic Mother Ship.}<08><1a 52>{<10 29>: Damn, with just this one ship we don't stand a chance!}<08>
+@16:57
+E <1b 00><11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00><1a 53>{<10 2a>: Commander, another large fleet is approaching from the opposite direction!....}<08><0c>{<10 2a>: Ah, that's the Gordic fleet!}<08><1a 49>{<10 30>: Commander, a transmission is coming in from the commander of the Gordic fleet.}<08><1b 00><1a 57>{<10 4d>: Hoy, Earthlings, can ye hear me?}<08><0c>{<10 4d>: The last great battle's here at long last! We'll scatter them Berserkers to the winds!}<08><0c>{<10 4d>: Them Berserkers move on orders from the Mother Ship.}<08><0c>{<10 4d>: Sink the Mother Ship and the day is ours!}<08><1b 01><1a 54>{<10 2b>: But the Mother Ship is unbelievably huge. Ordinary weapons are unlikely to work on it.}<08><1a 57>{<10 4d>: Grrr...<04 3c> Then what are we to do?}<08><1a 4e>{<10 28>: Well...}<08><1a 4f>{<10 29>: If attacking from outside is no good, we just smash it from the inside! We'll board the Mother Ship and destroy its Control Center!}<08><19 57>{<10 4d>: Oho, now that's real grit! Right, we'll take on the small fry!}<08><0c>{<10 4d>: You lot go and fight to yer hearts' content!}<08><1a 52>{<10 2b>: The Berserkers have noticed us! They're attacking!}<08><11 02><1b 00><05 ac>
+@16:58
+E <1a 49><11 00>{<10 28>: <07 02>Let's go, everyone!<04 14> This is the final battle!<04 14> Show them the pride of the Cyber Knights!}<08><11 02><1a 50><07 00><06 1b><10 29>: Yes!<02><0d 04><10 2a>: Yes!<02><0d 08><10 2b>: Yes!<02><0d 0c><10 2c>: Yes!<02><0d 10><10 2d>: Yes!<11 00><08>
+@16:59
+E <1a 4f>{<10 30>: A gigantic black hole with 3 million times the mass of the Sun. Diameter 18 million km. Its spacetime structure is of the Tomimatsu-Sato type.}<08>
+@16:60
+E <1b 01><1a 54>{<10 28>: Shine, activate the G-Wave communicator. At last we can talk with Mentana.}<08><1a 4c>{<10 2b>: Understood... switching it on.}<08><11 0e><1b 00><06 23><04 28><06 23><04 28><06 23><04 28><06 23><04 28>
+@16:61
+E <11 06><1a 70>{<10 51>: You have done well. With this, the universe has once again begun to walk the true path of evolution...}<08><0c>{<10 51>: But your struggle will go on...}<08><0c>{<10 51>: The evolution of life is an endless road of struggle, stretching over billions of years...}<08><0c>{<10 51>: Yet I am sure that you will survive and advance to a new stage...}<08><0c>{<10 51>: Never forget that strong heart which does not give up, however hopeless the situation...}<08><0c>{<10 51>: Now, I shall open the Gate. Return to your home...}
+@16:62
+E <1a 4d>{<10 30>: It would be safer to Jump quickly and leave this place.}<08>
+@16:63
+E <1a 49>{<10 30>: We are in combat. We cannot escape as things stand.}<08>
+@16:64
+E <11 16><1a 72>{Damage to Block No. 4!}<04 3c><0c>{Air pressure is dropping!}<04 3c><1a 73>{This is Medical!}<04 3c><0c>{EMP damage to the systems!}<04 3c><1b 00>
+@16:65
+E <11 16><1a 73>{Fire on the Bridge!}<04 3c><1a 72>{Commander! The Captain... the Captain is...!}<04 3c><1b 00>
+@16:66
+E <11 16><1a 72>{Heavy casualties! At this rate we'll be wiped out!}<04 3c><1a 73>{Damn those pirates!}<04 3c><0c>{They mean to torment us to death!}<04 3c><1b 00>
+@16:67
+E <1a 71>{Then our only choice is to escape.}<04 3c><0c>{We'll use the Jump Drive!}<04 3c><1a 73>{But, Commander!}<04 3c><0c>{If we Jump now, we risk a misjump..}<04 3c><1a 72>{That's right! We could be flung to the edge of the universe!}<04 3c><19 71>{But as things stand, we're done for.}<04 3c><0c>{Let's bet on the unknown.}<04 3c><0c>{Route all power to the Jump Generator!}<05 1e><04 3c><19 73>{Energy gain MAX!}<04 3c><05 37><19 72>{All systems to emergency mode!}<04 3c>
+@16:68
+E <19 73>{Defensive Field power is dropping!}<04 3c><19 71>{Hold it for just 10 more seconds!}<04 3c><19 73>{System condition orange!}<04 3c><19 72>{Can't set the Jump coordinates!}<04 3c><19 71>{Never mind! Go!}<1a 74>....3....<0c>....2....<0c>....1....<0c>....0<0b 0e 05>JUMP!<04 3c><1b 00>
+@16:69
+E <1a 70><11 06>{<10 51>: My children. I am Mentana... I was born together with the birth of the galaxy.}<08><0c>{<07 00><10 51>: <07 ff>For long ages I was alone, with no companion and no one to talk to....}<08><0c>{<07 00><10 51>: <07 ff>To ease my loneliness, I sowed the seeds of life in many forms all across the galaxy....}<08><0c>{<07 00><10 51>: <07 ff>I hoped that they would compete and evolve, and one day become beings that surpass me....}<08><0c>{<07 00><10 51>: <07 ff>It was I, too, who made life sprout in the seas of your home, Earth, 3.6 billion years ago....}<08><0c>{<07 00><10 51>: <07 ff>The race you call Berserkers evolved from the silicon life forms I created on Quasi, in the Oribo system....}<08><0c>{<07 00><10 51>: <07 ff>They are machine life, so the world they live in differs from that of organic life like you.}<08><0c>{<07 00><10 51>: <07 ff>Therefore no conflict should ever have arisen. An error must have occurred in their evolution program, and it is running out of control...}<08><1a 53><11 00>{<10 28>: Mentana, we want to return to our own world. Will you help us?}<11 06><08><1b 01><19 70>{<07 00><10 51>: <07 ff>Making a Gate that bends space is a simple thing for me. Pass through it, and you can return home in an instant.}<08><0c>{<07 00><10 51>: <07 ff>But once a Gate is made, it cannot be closed right away. That is what the Berserkers are waiting for....}<08><0c>{<07 00><10 51>: <07 ff>The Berserkers are watching me. Their fleet lurks inside the dark nebula right next door....}<08><0c>{<07 00><10 51>: <07 ff>If the Gate opens, they will surely plunge into it after you.}<08><0c>{<07 00><10 51>: <07 ff>And then they mean to stretch the hand of invasion to your world as well....}<08><1a 53><11 00>{<10 28>: So we can't go back to Earth until we destroy the Berserkers....}<11 06><08><1b 01><19 70>{<07 00><10 51>: <07 ff>There is no need to destroy every Berserker. At the center of the Berserker fleet is the Berserker Queen....}<08><0c>{<07 00><10 51>: <07 ff>The Berserker Queen is a twisted being, born from a bug in the evolution program.}<08><0c>{<07 00><10 51>: <07 ff>Destroy the Queen, and evolution will return to its true path....}<08><0c>{<07 00><10 51>: <07 ff>Go to the dark nebula. The Berserker Queen lurks there....}<08><11 00>
+@16:70
+E <1a 4c><11 04>{<10 28>: Thank you, Mentana. Farewell.}<08><0c>{<10 2b>: I wish we could have talked about so much more.}<08><0c>{<10 2d>: I'm sorry to say goodbye.}<08><0c>{<10 2c>: Goodbye!<04 1e> God!}<08><0c>{<10 2a>: Goodbye. Let's meet again someday.}<08><0c>{<10 29>: So long!}<11 06><08><1b 01><19 70>{<10 51>: Farewell, my children. But I believe the time will come when we meet again....}<08>
+@16:71
+E <11 14><1a 48>{<10 28>: Aren't the lights back on yet?}<1c 06><1b 01><1a 4e>{"Please wait a little longer."}<1c 03><1b 01><1a 53>{"Lab here. MICA's program is back to normal."}<1c 03><1b 01><1a 54>{<10 30>: <06 39>mR<04 14><06 39>F-<04 14>3,8<04 1e>B=W<06 39>1<04 14>/h4*....<03><07 10>I am <07 0c>combat analy<07 09>sis AI <07 ff>MICA...<04 1e>!}<1c 03><0c>{<10 30>: It seems the shock of the Jump left me a little buggy. I apologize for the trouble.}<1c 03><1b 01><1a 57>{<10 28>: Never mind that. Analyze our situation.}<1c 03><1b 01><1a 54>{<10 30>: This appears to be the central region of the galaxy. Exact position unknown, as there is no data..}<1c 03><0c>{<10 30>: <07 01>Please wait!<07 ff><04 3c> Radio waves are coming from a nearby planet!}<1c 03><1b 01><1a 48>{<10 28>: Radio waves...?!}<1c 03><1b 02><1a 52>{"Repair crew here. The electrical system fault is fixed. Lights coming on."}<1c 08><11 00>
+@16:72
+E <1a 4c>{<10 30>: This is the black hole Mentana.}<08><1b 01><1a 54>{<10 28>: Shine, activate the G-Wave communicator. I wonder if this will get us back to Earth?}<08><1a 4c>{<10 2b>: Understood... switching it on.}<08><11 0e><1b 00><06 23><04 28><06 23><04 28><06 23><04 28><06 23><04 28>
+@16:73
+E A51-23X<0d f9>A48-61X<0d f9>B50-03X<0d f9>A81-27Y<0d f9>
+@16:74
+E <11 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><04 10><06 39><04 0a><06 39><04 0a><06 39><04 0a><06 39><04 0a><11 00>
+@16:75
+E <08><0c><07 00><10 51>: <07 ff>

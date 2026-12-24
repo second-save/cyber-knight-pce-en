@@ -1,0 +1,26 @@
+@27:1
+E <1a 2e>{<10 4a>: Welcome to planet Ricklasse. I am a unit specially created to converse with you organic lifeforms.}<08><1a 23>{<10 1f>: Are you robots?}<08><19 2e>{<10 4a>: No, we are not robots. We are machine lifeforms that evolved from the silicon lifeforms of the 1st planet of Oribo. We can think for ourselves, multiply our kind and evolve.}<08><0c>{<10 4a>: The machine lifeforms you call Berserkers were originally our kin.}<08><0c>{<10 4a>: By nature, we machine lifeforms and you organic lifeforms live in entirely different worlds, so there should never have been any conflict between us.}<08><0c>{<10 4a>: But a serious bug arose in the evolution program, and a new lifeform was born that combined the traits of machine and organism.}<08><19 23>{<10 1e>: Machine mutants, in other words?}<08><19 2e>{<10 4a>: Those are the Berserkers. They take organic lifeforms as their model and go on evolving further and further.}<08>
+@27:2
+E <1a 24>{<10 4a>: We no longer have the power to stop the Berserkers. You are our only hope.}<08><0c>{<10 4a>: Please wipe them out and correct the bug in the evolution program.}<08>
+@27:3
+E <1b 00><1a 1f>{<10 2b>: Why are the Berserkers searching for the Monuments?}<08><1a 2e>{<10 4a>: They are trying to uncover the secret of Mentana. According to legend, Mentana lies at the center of the galaxy and rules over time and space.}<08><0c>{<10 4a>: It is said that Mentana can create hyperspace gates that allow a Jump across thousands of light-years in an instant.}<08><0c>{<10 4a>: The Black Cube you found is a G-Wave generator, built by the vanished ancient race in order to converse with Mentana.}<08><0c>{<10 4a>: The ancient race kept the use of the Cube secret. They scattered the clues across 4 planets. Once all the clues are gathered, a communicator that can converse with Mentana can be built.}<08><0c>{<10 4a>: If the Berserkers were to gain the power of Mentana....<04 3c> they could even conquer the galaxy.}<08>
+@27:4
+E <1a 24>{<10 4a>: Thank you. The evolution program has been corrected. Let us go on coexisting in peace.}<08>
+@27:5
+E <1a 28><10 4a>: Plan....<1c 01><0d f8>Produce.<1c 01><0d f8>Ship....<1c 01><0d f8>Consume.<08>
+@27:6
+E <1a 2a><10 4a>: Generate<1c 01><0d f8>Energy..<1c 01><0d f8>Fuel....<1c 01><0d f8>Power...<08>
+@27:7
+E <1a 2b><10 4a>: Semicon.<1c 01><0d f8>Silicon.<1c 01><0d f8>LSI.....<1c 01><0d f8>Microchip<08>
+@27:8
+E <1a 28><10 4a>: Larven..<1c 01><0d f8>Trader..<1c 01><0d f8>Much....<1c 01><0d f8>obliged.<08>
+@27:9
+E <1a 2a><10 4a>: Blk Cube<1c 01><0d f8>G-Wave..<1c 01><0d f8>Talk....<1c 01><0d f8>Mentana.<08>
+@27:10
+E <1a 2b><10 4a>: Star....<1c 01><0d f8>Planet..<1c 01><0d f8>Moon....<1c 01><0d f8>Orbit...<08>
+@27:11
+E <1a 28><10 4a>: X-ray...<1c 01><0d f8>Gamma...<1c 01><0d f8>Muon....<1c 01><0d f8>Neutrino<08>
+@27:12
+E <1a 2a><10 4a>: Life.<1c 01><0d fb>Machine<1c 01><0d f9>Breed....<1c 01><0d f7>Evolve......<08>
+@27:13
+E <1a 2a><10 4a>: Program.<1c 01><0d f8>Routine.<1c 01><1a 2b>..Error..<1c 01><0d ff> <0d fe> <0d fe> <0d fe> <0d fe> <0d fe> <0d fe> <0d fe> <0d fe> <1c 01><1b 01><0b 06 09>ine: Debug....<08>

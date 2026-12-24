@@ -1,0 +1,44 @@
+@24:1
+E <1a 20>{<10 48>: This here sulfur's nice 'n' cold 'n' tasty. Won't ya have a sip?}<08>
+@24:2
+E <1a 1e>{<10 48>: Sure is a cold one today. The cadmium pond's done froze over.}<08>
+@24:3
+E <1a 1e>{<10 48>: We don't hardly ever get folks from outside. Go on, stay a spell.}<08>
+@24:4
+E <1a 22>{<10 48>: Hyaa, you folks' bodies sure are cold!}<08>
+@24:5
+E <1a 22>{<10 48>: We live peaceful-like here.}<08>
+@24:6
+E <1a 24>{<10 48>: Few days back there was a big ol' noise down in the south valley. Reckon somethin' mighty big hit the ground.}<08>
+@24:7
+E <1a 1e>{<10 48>: I know there's a place called space, but I ain't never been.}<08>
+@24:8
+E <1a 1e>{<10 48>: You folks drink chilled steam, ya say?<04 1e> Now ain't that peculiar.}<08>
+@24:9
+E <1a 1e>{<10 48>: Way things look, tomorrow'll be fine weather. Might even rain sulfuric acid.}<08>
+@24:10
+E <1a 2a>{<10 48>: Stay a spell, why don't ya.}<08>
+@24:11
+E <1a 20>{<10 48>: How d'you folks go about moltin'?}<08>
+@24:12
+E <1a 22>{<10 48>: Mentana?<04 1e> Ain't never heard o' no such thing.}<08>
+@24:13
+E <1a 22>{<10 48>: Didja find what you was lookin' for?}<08>
+@24:14
+E <1a 22>{<10 48>: Reckon us folks'll get to go to space someday?}<08>
+@24:15
+E <1a 25>{<10 2c>: This device is a Berserker data bank. Same type as the one in the undersea base. Let's see....}<08><1a 2a>...- .-..--. -..<19 25>{<10 2c>: Got it! I'll run it through the translator.}<08><1a 1a>{"....pirate<06 22>....attack<06 26> ....sustained<06 28>....main engine<06 22> failure....<06 26>crash-landed...."}<08><0c>{"....biochips<06 28>.... sulfuric acid...<06 22>corroded...<06 22>machines<06 26> ....ignoring orders<06 28>...out of control<06 26>..."}<08><0c>{"....space<06 28>....we....<06 26> ...Queen<06 28>....ruler<06 26>..."}<08><19 25>{<10 2c>: No good. The memory's been completely eaten away by sulfuric acid!}<08>
+@24:16
+E <1a 1f>{<10 1f>: What is this device? I wonder if Vind could make sense of it.}<08>
+@24:17
+E <1a 29>{<10 1f>: It's badly wrecked.}<08>
+@24:18
+E <1a 24>{<10 2b>: There's no control signal being transmitted.}<08><0c>{<10 2b>: The Berserkers in this ship seem to have lost their control and are moving around on their own.}<08>
+@24:19
+E <1a 25>{<10 1f>: This container is full of corpses! So they were in the middle of transporting the people they abducted from Farworld....}<08>
+@24:20
+E <1a 1f>{<10 1f>: Looks like this is what we came for. All right, let's haul it out!}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Obtained the new weapon, the Nega-Ball!}<08><07 00><1b 01><11 00>
+@24:21
+E <11 02><1b 00><1a 1c><07 01><06 1b>
+@24:22
+E <07 00><1b 01><11 00>

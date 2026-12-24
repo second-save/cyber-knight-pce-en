@@ -1,0 +1,5 @@
+@G:29
+@29:1
+E <1a 25>{<10 1f>: There's the Monument! Let's record the writing carved on its surface with the video camera.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Recorded it with the video camera!}<08><07 00><1b 01><11 00><1b 00><1a 1e><06 39>{<10 30>: <06 39>This is the Swordfish.}<08><0c>{<10 30>: Please bring that data back to the Swordfish.}<08><1a 23>{<10 1f>: Roger! Returning at once.}<08>
+@29:2
+E <1a 1f>{A mysterious Monument. Something like symbols is carved into it....}<08>

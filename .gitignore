@@ -1,0 +1,9 @@
+release/
+sta/
+snap*/
+__pycache__/
+*.pce
+*.ips
+script/*.jp.txt
+build_report.txt
+.DS_Store

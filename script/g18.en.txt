@@ -1,0 +1,112 @@
+@18:1
+E <1a 2a>{<10 3f>: Welcome, welcome!}<08>
+@18:2
+E <1a 1e>{<10 3f>: We're the Trader folk. Merchants of the stars, that's us.}<08>
+@18:3
+E <1a 25>{<10 1f>: We ran into some suspicious robots of unknown origin. Do you know anything about them?}<08><1a 24>{<10 3f>: <07 0a>Suspicious robots!<07 01><04 3c> Oh, I know about those.}<07 ff><08><0c>{<10 3f>: They showed up out of nowhere, and now they're running wild on planets all over. Awful bad for our business!}<08><19 25>{<10 1f>: What on earth are they?}<08><19 24>{<10 3f>: Beats me. Who built 'em, what planet they came from...}<08><0c>{<10 3f>: Anyhow, looks like they're killing every living thing they come across. A nasty bunch, they are.}<08>
+@18:4
+E <19 25>{<10 2d>: Just like Berserkers.}<08><19 24>{<10 3f>: What's that?}<08><19 25>{<10 2d>: Mad warriors from the legends of Earth.}<08><0c>{<10 2d>: Demonic beings that slaughter every living thing without distinction.}<08><19 24>{<10 3f>: Berserkers!<04 1e> Now that's a good name. We'll call 'em that from now on too.}<08>
+@18:5
+E <19 25>{<10 29>: Just like Berserkers.}<08><19 24>{<10 3f>: What's that?}<08><19 25>{<10 29>: I read about them in some old SF once. Unmanned war machines that slaughter every living thing without distinction.}<08><19 24>{<10 3f>: Berserkers!<04 1e> Now that's a good name. We'll call 'em that from now on too.}<08>
+@18:6
+E <19 25>{<10 1f>: Just like Berserkers.}<08><19 24>{<10 3f>: What's that?}<08><19 25>{<10 1f>: They show up a lot in RPGs. Crazed warriors who slaughter anyone they meet.}<08><19 24>{<10 3f>: Berserkers!<04 1e> Now that's a good name. We'll call 'em that from now on too.}<08>
+@18:7
+E <1a 1e>{<10 3f>: Those Berserkers are a real headache for us, I tell you!}<08>
+@18:8
+E <1a 24>{<10 3f>: Thank you kindly. With the Berserkers gone thanks to you folks, we're saved. Have a safe trip home!}<08>
+@18:9
+E <1a 24>{<10 3f>: Why can we talk with you folks, you ask?}<08><0c>{<10 3f>: It's thanks to this auto-translator. With one of these you can understand the languages of seven planets.}<08>
+@18:10
+E <1a 1e>{<10 3f>: Got yourselves an auto-translator, did you? Good for you!}<08>
+@18:11
+E <1a 2e>{<10 3f>: You folks wouldn't have a Red Crystal, would you? If you do, I'll trade you a Jump Booster for it!}<08><0c>{<10 3f>: It's a gadget that powers up your Jump Generator. Fit it to your starship and your jump range doubles just like that!}<08>
+@18:12
+E <1b 01><1a 2d>{<10 1f>: Where can we get a Red Crystal?}<08><1a 26>{<10 3f>: Word is somebody saw some on Rayline in the Mepsid system.}<08>{They say there's a black Monument nearby.}<08>
+@18:13
+E <1b 00><1a 23>{<10 1f>: Is this what you mean by a Red Crystal?}<08><1a 24>{<10 3f>: Ah, that's it! That's just what I wanted!}<08><0c>{<10 3f>: As promised, the Jump Booster's yours. Take good care of it now.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Jump Booster!}<08><07 00><1b 01><11 00><07 ff><1a 28>{<10 3f>: Much obliged!}<08>
+@18:14
+E <1a 28>{<10 3f>: Much obliged!}<08>
+@18:15
+E <1a 24>{<10 3f>: Boy, that Red Crystal you fetched me was the best! Ain't nothing in this world that tasty.}<08>
+@18:16
+E <1a 1a>{<10 3f>: Hey, you there. Need a shiny new auto-translator?}<08><0c>{<10 3f>: Bring me one of the wooden sculptures the folks on Jance in the Kugel system make, and I'll trade you!}<08>
+@18:17
+E <1a 1a>{<10 3f>: Oh, you brought me a sculpture? Let's have a look<07 14>.... hmm, <07 ff>now this is a genuine work of art.}<08><0c>{<10 3f>: As promised, the auto-translator's yours. Mighty handy thing, this!}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Auto-Translator!}<08><07 00><1b 01><11 00><07 ff><1a 28>{<10 3f>: Much obliged!}<08>
+@18:18
+E <1a 28>{<10 3f>: Much obliged!}<08>
+@18:19
+E <1a 1e>{<10 3f>: That sculpture sold for a fine price. I made a killing, thanks to you!}<08>
+@18:20
+E <1a 24>{<10 3f>: We're right in the middle of developing one heck of a weapon. Hang on just a bit longer.}<08>
+@18:21
+E <1a 24>{<10 3f>: You brought me a Pyroworm fang? Must've been rough, eh?}<08><0c>{<10 3f>: As promised, the Disintegrator's yours. One shot of this and any Berserker's done for!}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Disintegrator!}<08><07 00><1b 01><11 00><07 ff><1a 28>{<10 3f>: Much obliged!}<08>
+@18:22
+E <1a 1e>{<10 3f>: We make folk medicine out of Pyroworm fangs.}<08>
+@18:23
+E <1a 2e>{<10 3f>: They say the 'Song of Joy' sung by the whale folk of Jarzera in the Lancod system is something wonderful. Record it and bring it to me, and I'll tell you something good!}<08><0c>{<10 3f>: It's word of a fabled treasure left behind by an extinct ancient race. The most wonderful treasure in the whole universe, they say.}<08><0c>{<10 3f>: Can't hurt to know!}<08>
+@18:24
+E <1a 1e>{<10 3f>: Oh, you recorded the Song of Joy for me? Let's hear it.}<08><11 06><1b 00><05 16><1a 1c><07 02>PLAY<07 4b>                       <07 ff><1b 01><11 00><1a 2e>{<10 3f>: <07 14>My, that's truly <07 ff>a fine melody! I'm moved.<04 3c> Well then, as promised, I'll tell you about the treasure.}<08><0c>{<10 3f>: They say the ancient race had a machine that could talk with Mentana. With that, Mentana will grant any wish you like.}<08><0c>{<10 3f>: On the brink of extinction, the ancient race carved the secret of that machine onto four Monuments and scattered them across four planets, so they say.}<08><1a 1f>{<10 1f>: So that's it!<04 1e> That's the secret those Monuments were hiding!}<08><19 2e>{<10 3f>: If you folks want Mentana to grant your wish too, hurry up and collect the records of all four Monuments!}<08><19 1f>{<10 1f>: And then we'll be able to talk with Mentana!}<08><19 2e><05 0b>{<10 3f>: That's right. Give it your best! Well then, much obliged!}<08>
+@18:25
+E <1a 24>{<10 3f>: We decided to put that song out as a record. A smash hit, no doubt about it!}<08>
+@18:26
+E <1a 1e>{<10 3f>: I hear space pirates are on the prowl. Watch yourselves.}<08>
+@18:27
+E <1a 24>{<10 3f>: Lately pirates keep hitting our cargo, and it's a real headache.}<08><0c>{<10 3f>: Couldn't you folks find the pirates' base and wipe 'em out?}<08><0c>{<10 3f>: Take care of the pirates and I'll give you a New Jump Drive as thanks.}<08><0c>{<10 3f>: With this, your jump range goes up tenfold.}<08>
+@18:28
+E <1a 2e>{<10 3f>: Oh, well done! Now that you've wiped out the pirates, we can get on with business in peace.}<08><0c>{<10 3f>: As promised, the New Jump Drive is yours.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the New Jump Drive!}<08><07 00><1b 01><11 00><1a 2e>{<10 3f>: I know! Since you've got it, why not take that New Jump Drive for a test run and go meet the Gordic in the Seloid system?}<08><0c>{<10 3f>: They say they're going to crush the Berserkers. Mighty brave folk. They'll fight alongside you for sure!}<08><03>{"Well then, much obliged!"}<08>
+@18:29
+E <1a 22>{<10 3f>: Take care! See you again someday!}<08>
+@18:30
+E <1a 24>{<10 3f>: I've heard the legend of Mentana. A great god who scattered life across this universe, so they say.}<08><1a 21>{<10 1f>: Do you know where Mentana is?}<08><19 24>{<10 3f>: Couldn't tell you. We Traders got no interest in anything but business.}<08>
+@18:31
+E <1a 24>{<10 3f>: Whoa, that black hole was Mentana? I'll have to go pay my respects sometime.}<08>
+@18:32
+E <1a 28>{<10 3f>: <07 0a>Can't complain.}<08>
+@18:33
+E <1a 2a>{<10 3f>: <07 01>Busy, busy!}<08>
+@18:34
+E <1a 2b>{<10 3f>: Business is a bust.}<08>
+@18:35
+E <1a 22>{<10 3f>: Business is booming!}<08>
+@18:36
+E <1a 2d><11 02><07 0a><0d 02><06 25>P<0e 06><06 25>K<0d 02><06 28>a<0e fc><06 28>5<0d fc><06 28>D<0e 06><06 28>H<07 ff><1a 1e><11 00>{<10 3f>: No good, the auto-translator's acting up.<04 1e> What a pain.}<08>
+@18:37
+E <1a 28>{<10 3f>: Making money?}<08>
+@18:38
+E <1a 24>{<10 3f>: It's finished at last! Our new weapon, the Disintegrator! Tremendous power.}<08><0c>{<10 3f>: To celebrate the launch, I'll let it go cheap for now.}<08><0c>{<10 3f>: Bring me a fang from the Pyroworms that live on Quasi in the Oribo system and I'll trade you!}<08>
+@18:39
+E <1a 24>{<10 3f>: Mentana? Oh, I know that one. The god of booming business, right!}<08><0c>{<10 3f>: A real, living god, of course. Make a wish and booming business is guaranteed!}<08>
+@18:40
+E <1a 23><10 3f>: Ugh<04 1e><0d fe><04 1e><0d 04><04 3c><0d fe><04 1e><0d fc><04 3c><0d 02><04 1e><0d fd><04 3c><0d 06><04 1e><0d fc><04 3c>I'm dru<0d fc><04 1e><0d 04>nk. Hi<04 3c>c!<08>
+@18:41
+E <1a 1e>{<10 3f>: My, you've put together a whole lot of fine weapons.<04 1e> Hi<04 3c>c!}<08><0c>{<10 3f>: How about it? Trade 'em for this booze of mine?<04 1e> Hi<04 3c>c!}<08>
+@18:42
+E <1a 1e>{<10 3f>: My husband's off on a faraway planet hunting for treasure.}<08><0c>{<10 3f>: He'll come home with heaps of treasure for sure!}<08>
+@18:43
+E <1a 24>{<10 3f>: A telegram came from my son, who's off treasure hunting in the FH154 system!}<08>
+@18:44
+E <1a 29>{<10 1f>: <07 0a>Ohh..<04 1e> a telegram?}<08><1b 02><07 ff><1a 2a>{<10 3f>: Let's see<07 10>...}<08><1a 2d><02><02>{..SEND MONEY..}<08><19 2a><07 01>{<10 3f>: Why, that little...!}<08>
+@18:45
+E <1a 1e>{<10 3f>: A telegram came from my son, who's off treasure hunting!}<08><0c>{<10 3f>: He says you folks rescued him. Thank you kindly!}<08>
+@18:46
+E <1a 24>{<10 3f>: By the way, I hear some ruins of the ancient race have been discovered.}<08><0c>{<10 3f>: Bet they'll dig up heaps of ancient treasure. Miss the boat and you'll lose out big!}<08><1a 23>{<10 1f>: Which planet were they found on?}<08><19 24>{<10 3f>: Aw, you got me there. Ha ha... hahahahaha.}<08>
+@18:47
+E <1a 24>{<10 3f>: Found the treasure yet?<04 28> If you have, I'll take it off your hands for a good price!!}<08><1a 23>{<10 1f>: Aw, you got me there. Ha ha, ha.}<08><19 24>{<10 3f>: <07 10>..... .....}<08>
+@18:48
+E <1a 2b><10 3f>: y'know<04 14><0d fa>y'hear<04 14><0d fa>y'know<04 14><0d fa>y'hear<04 14><0d fa>y'know<04 14><0d fa>y'hear<04 14>
+@18:49
+E <1a 25><11 10><10 3f>:<0e 04><0d ff><07 14>B<0e ff>l<0e ff>o<0e 03><04 3c>o<0e fe>m<0e 01>,<0e fd><0e fb><0d 01><1c 02><0e 05>b<0e 01>l<0e 03>o<0e fd>o<0e fe>m<0e 04>i<0e 00>n<0e 00><0e f8><04 14><0d f8><04 14><0e 08><0d 08><04 14><0e f8><0d 04><04 14><0d fd><04 14><0e 08><04 14>t<0e 01>u<0e fa>l<0e 04>i<0e fe>p<0e 03>s<08><11 00><07 ff><1b 01><1a 25>{<10 3f>: How's that?<04 1e> My singing?<04 1e> Got a fine warble to it, don't it! I'm thinking of switching careers and becoming a singer!}<08>
+@18:50
+E <1a 1f>{<10 1f>: Where is the pirates' home base?}<08><19 24>{<10 3f>: If we knew that, we wouldn't be asking you folks!}<08>
+@18:51
+E <08><19 24>{<10 3f>: What's that?}<08><19 25>
+@18:52
+E <08><19 24>{<10 3f>: Berserkers!<04 1e> Now that's a good name. We'll call 'em that from now on too.}
+@18:53
+E <1a 28>{<10 3f>: Much obliged!}
+@18:54
+E <11 02><1b 00><1a 1c><07 01><06 1b>
+@18:55
+E <07 00><1b 01><11 00>
+@18:56
+E <11 06><1b 00><05 16><1a 1c><07 02>PLAY<07 4b>                       <07 ff><1b 01><11 00>

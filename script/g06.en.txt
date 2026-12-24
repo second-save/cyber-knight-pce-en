@@ -1,0 +1,124 @@
+@6:0
+E 
+@6:1
+E 
+@6:2
+E 
+@6:3
+E 
+@6:4
+E 
+@6:5
+E 
+@6:6
+E 
+@6:7
+E 
+@6:8
+E AD2352.11.21
+@6:9
+E SS Swordfish
+@6:10
+E Acting Capt. <10 28>'s log
+@6:11
+E Our starship Swordfish was
+@6:12
+E ambushed by space pirates
+@6:13
+E during an operation.
+@6:14
+E The fierce battle left the
+@6:15
+E Swordfish badly damaged.
+@6:16
+E Engine damage cut our power,
+@6:17
+E we couldn't outrun them.
+@6:18
+E Knowing the risk, I ordered
+@6:19
+E the Jump Drive engaged. It
+@6:20
+E was our last chance.
+@6:21
+E The result was a misjump.
+@6:22
+E The Swordfish was thrown
+@6:23
+E out near an unknown planet,
+@6:24
+E far from familiar space.
+@6:25
+E We seem to be somewhere
+@6:26
+E near the galactic core.
+@6:27
+E Earth is 8500 parsecs away.
+@6:28
+E Many of the crew were lost,
+@6:29
+E including our commanding
+@6:30
+E officer, Captain Dnieprov.
+@6:31
+E The Clone Codes kept in the
+@6:32
+E Medical Room are destroyed,
+@6:33
+E they cannot be cloned back.
+@6:34
+E Only 23 of us survive.
+@6:35
+E Only six, counting myself,
+@6:36
+E can pilot Battle Modules.
+@6:37
+E Luckily the main computer,
+@6:38
+E MICA is intact. We can fly.
+@6:39
+E But the Jump Generator's
+@6:40
+E Monopole Coil is broken.
+@6:41
+E We cannot make a Jump.
+@6:42
+E Slower than light, it would
+@6:43
+E take us tens of millennia
+@6:44
+E to reach Earth.
+@6:45
+E Can we even survive out
+@6:46
+E here on our own?
+@6:47
+E 
+@6:48
+E Can we ever return home...?
+@6:49
+E 
+@6:50
+E 
+@6:51
+E <0b 00 00>
+@6:52
+E 
+@6:53
+E 
+@6:54
+E 
+@6:55
+E 
+@6:56
+E 
+@6:57
+E 
+@6:58
+E 
+@6:59
+E 
+@6:60
+E 
+@6:61
+E 

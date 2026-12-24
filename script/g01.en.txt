@@ -1,0 +1,198 @@
+@1:32
+E ----
+@1:33
+E Rex
+@1:34
+E Winner
+@1:35
+E Sheriff
+@1:36
+E Titan
+@1:37
+E Saurus
+@1:40
+E <13 c2 3d>
+@1:41
+E Klein
+@1:42
+E Kiri
+@1:43
+E Shine
+@1:44
+E Vind
+@1:45
+E Nijina
+@1:48
+E MICA
+@1:50
+E Captain
+@1:51
+E Pilot
+@1:52
+E Professor
+@1:53
+E Doctor
+@1:54
+E Engineer
+@1:59
+E Backup Memory
+@1:60
+E Professor
+@1:61
+E President
+@1:62
+E First Lady
+@1:63
+E Trader
+@1:64
+E Robot
+@1:65
+E Seekran
+@1:66
+E Elder
+@1:67
+E Caveman
+@1:68
+E Chief
+@1:69
+E Rock
+@1:70
+E Silicon Being
+@1:71
+E Whale
+@1:72
+E Scorpion
+@1:73
+E Pirate
+@1:74
+E Machine
+@1:75
+E Soldier
+@1:76
+E General
+@1:77
+E Commandant
+@1:78
+E Galaisian
+@1:79
+E Slaure
+@1:80
+E Queen
+@1:81
+E Mentana
+@1:100
+E Star Map
+@1:101
+E Monopole Coil
+@1:102
+E Jump Booster
+@1:103
+E New Jump Drive
+@1:104
+E Auto-Translator
+@1:105
+E Sculpture
+@1:106
+E Red Crystal
+@1:107
+E Pyroworm Fang
+@1:108
+E Song of Joy
+@1:109
+E Black Globe Data
+@1:110
+E Old Video Disc
+@1:111
+E G-Wave Comm
+@1:112
+E Black Cube
+@1:113
+E Monument 1 Data
+@1:114
+E Monument 2 Data
+@1:115
+E Monument 3 Data
+@1:116
+E Monument 4 Data
+@1:131
+E Rabbers
+@1:132
+E Waldring
+@1:133
+E Mepsid
+@1:134
+E Albin
+@1:135
+E Kugel
+@1:136
+E Oribo
+@1:137
+E Lancod
+@1:138
+E Merinx
+@1:139
+E FH154
+@1:140
+E Turkings
+@1:141
+E Byton
+@1:142
+E Seloid
+@1:143
+E Foo
+@1:144
+E Xanter
+@1:145
+E Yorn
+@1:146
+E ICE-5
+@1:147
+E SgrA West
+@1:148
+E Chabrone
+@1:149
+E BBL17
+@1:150
+E LW3174
+@1:151
+E New Samaron
+@1:152
+E Ganzen
+@1:153
+E Manzren
+@1:154
+E TMD334
+@1:155
+E Cartos
+@1:156
+E Baygleard
+@1:161
+E Farworld
+@1:162
+E Larven
+@1:163
+E Rayline
+@1:164
+E Seekler
+@1:165
+E Jance
+@1:166
+E Quasi
+@1:167
+E Jarzera
+@1:168
+E Hulk
+@1:169
+E Ibrad
+@1:170
+E Mondolton
+@1:171
+E Ricklasse
+@1:172
+E Gordic
+@1:173
+E Albados
+@1:174
+E Galais
+@1:175
+E Slaure

@@ -1,0 +1,7 @@
+@G:32
+@32:1
+E <1a 24>{<10 4d>: We did it!<04 1e> The Berserker fleet's scatterin' and runnin' for it!<04 1e> A grand victory for us!}<08>
+@32:2
+E <11 06><05 ac><1a 24>{<10 50>: I am the Queen. <05 ac>I am the one who stands at the summit of all machine life!}<08><0c><05 ac>{<10 50>: Insolent, for mere lowly organic life to intrude this far!}<08><0c><05 ac>{<10 50>: I shall crush you myself!}<08><11 00>
+@32:3
+E <11 06><05 83><1a 1f>{When the Berserker Queen fell, a mysterious voice echoed all around....}<08><1b 00><1a 24>{"You have done well....}<1c 02>{The bug that infested my core has been removed....}<1c 02>{My functions have returned to normal...."}<08><1b 00><1a 1e>{"It was a long and unhappy war....}<1c 02>{But I shall fight you no longer."}<08><1b 00><1a 24>{"It was all brought about by my bug....}<1c 02>{My self-evolution system ran out of control, and I was walking a twisted path of evolution...."}<08><1b 00><1a 24>{"I have built a new debug system into myself....}<1c 02>{A failure like this will not happen again....}<1c 02>{I promise."}<08><1b 00><1a 24>{"Farewell.... From now on, let us each walk our own separate path of evolution...."}<08><1b 00><1a 1e>{"...."}<08><1b 00><1a 22>{"...."}<08><1b 00><1a 23><11 04>{<10 1f>: ...Looks like it's over...}<08><1b 00><1a 1f>{<10 1f>: Mission complete. Returning to the Swordfish.}<08><11 00>

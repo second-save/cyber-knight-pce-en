@@ -1,0 +1,70 @@
+@21:1
+E <1a 22>{<10 43>: Demons, get out!}<08><1a 1f>{<10 1f>: You can speak the language of Earth? Are you Earth people?}<08><19 22>{<10 43>: Don't know such things. Get out!}<08>
+@21:2
+E <1a 20>{<10 43>: You, can't trust.}<08>
+@21:3
+E <1a 1e>{<10 43>: Metal demons took everyone away. My sister too<07 0f>....}<08>
+@21:4
+E <1a 1e>{<10 43>: Everyone held in building across river.}<08>
+@21:5
+E <1a 20>{<10 43>: Nothing to say to you!}<08>
+@21:6
+E <1a 22>{<10 43>: Sorry we doubted you!}<08>
+@21:7
+E <1a 22>{<10 43>: You, messengers of the gods!}<08>
+@21:8
+E <1a 20>{<10 43>: My sister came back!}<08>
+@21:9
+E <1a 22>{<10 43>: Glad they are safe.}<08>
+@21:10
+E <1a 2b>{<10 43>: Happy day, happy day.}<08>
+@21:11
+E <1a 1a>{<10 44>: Thanks to you, everyone is saved. I give you thanks.}<08><1a 25>{<10 1f>: By the way, I heard that you have a wonderful sculpture....}<08><19 1a>{<10 44>: Oh, that thing. Our ancestors carved it from wood to pass the time. If you like, you may have it.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Sculpture!}<08><07 00><1b 01><11 00><07 ff><1a 25>{<10 1f>: I've seen the shape of this sculpture before<07 0f>....?<04 3c><07 ff> That's it, the emigrant ship Europa on Farworld!}<08><1a 24>{<10 44>: Our ancestors moved from Uropa, the great ship that flies the sky, into a small ship and came down to this planet.}<08><0c>{<10 44>: But the ship broke and they could not go back, so it is told.}<08><0c>{<10 44>: Led by the hero Rudga, our ancestors survived, fighting the dinosaurs and harsh nature.}<08><19 25>{<10 1f>: So that's how it was....<04 28> Then you really are people of Earth, the same as us!}<08><0c>{<10 1f>: What do you say? Our starship could carry you to Farworld....?}<08><19 24>{<10 44>: No, we will not go. To us, this planet is already home. We have no wish to leave it.}<08><19 25>{<10 1f>: But what if the Berserkers attack again?}<08><19 24>{<10 44>: We mean to move deep into the jungle. So that they never catch us again.}<08>
+@21:12
+E <1a 22>{<10 44>: You have our thanks.<04 28> Farewell!}<08>
+@21:14
+E <1a 25>{<10 1f>: Looks like a landing shuttle. It must have crashed a long time ago. What a wreck.}<08>
+@21:15
+E <1a 1f>{<10 1f>: This seems to be the cockpit, but the instruments are all broken.}<08>
+@21:16
+E <1a 25>{<10 1f>: This is<07 10>...<04 3c><07 ff> an old-type video disc.<04 3c> An antique.<04 3c> I wonder if anything is recorded on it?}<08><0c><02><02>{<10 1f>: Let's take it along just in case.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Old Video Disc!}<08><07 00><1b 01><11 00>
+@21:17
+E <1a 26>{<10 1f>: The cavemen are trapped inside a barrier.}<08>{There must be a barrier generator somewhere. If we cut its switch....}<08>
+@21:19
+E <1a 29>{<10 43>: Everybody run!}<08>
+@21:21
+E <1a 1f>{<10 1f>: This building is full of dismembered human corpses!}<08>
+@21:22
+E <1b 00><1a 2e>{<10 2d>: This is a research facility. The Berserkers are dissecting the humans they captured and studying how their bodies are built!}<08><1a 25>{<10 28>: What? What do you mean, Nijina?}<08><19 2e>{<10 2d>: The Berserkers are machines, and yet they are shaped like living creatures. They are probably copying the body structures of living things, I think.}<08><0c>{<10 2d>: Perhaps this time they mean to use the human body as a model to build a new kind of Berserker....?}<08><19 25>{<10 28>: Machines that go on evolving endlessly by modeling themselves on living things! What monsters!}<08>
+@21:23
+E <1b 00><1a 2e>{<10 2d>: This is a research facility. The Berserkers are dissecting the humans they captured and studying how their bodies are built!}<08><0c>{<10 2d>: The Berserkers are machines, and yet they are shaped like living creatures. They are probably copying the body structures of living things.}<08><0c>{<10 2d>: Perhaps this time they mean to use the human body as a model to build a new kind of Berserker....?}<08>
+@21:24
+E <1a 1f>{<10 1f>: This Monument has been destroyed. Whose doing could it be?}<08>
+@21:25
+E <1a 23>{<10 1f>: An old video disc?}<08>
+@21:26
+E <1a 22>{<10 1f>: <07 10>An old video disc...}<08>
+@21:27
+E <1a 22>{<10 1f>: <07 0a>An old...<04 3c> video disc...}<08>
+@21:28
+E <1a 23><11 04>{<10 1f>: Ah!<04 3c> The Europa's!}<08><11 00>
+@21:29
+E <1a 1f>{<10 2c>: It's the security system for the barrier switch.}<08><11 02><1b 00><1a 1c><07 01><06 24>{Security system disabled.}<08><07 00><1b 01><11 00>
+@21:31
+E <1a 1f>{<10 2c>: Now we can turn the barrier switch OFF.}<08>
+@21:32
+E <1a 23>{<10 1f>: What is this system for, I wonder?}<08>
+@21:33
+E <1a 25>{<10 2c>: This switch is guarded by a security system. We have to disable that first.}<08>
+@21:34
+E <1a 1f>{<10 2c>: There is still a security system that hasn't been disabled.}<08>
+@21:35
+E <1a 23>{<10 2c>: All that's left is to push this button.}<08><11 02><1b 00><1a 1c><07 01><06 1c>{Barrier generator switch OFF!}<08><07 00><1b 01><11 00>
+@21:36
+E <1a 25>{<10 1f>: I can't turn the barrier generator switch OFF.<04 3c> I should have brought Vind along.}<08>
+@21:37
+E <11 02><1b 00><1a 1c><07 01><06 1c>
+@21:38
+E <1b 00><1a 2e>{<10 2d>: This is a research facility. The Berserkers are dissecting the humans they captured and studying how their bodies are built!}
+@21:39
+E {<10 2d>: Perhaps this time they mean to use the human body as a model to build a new kind of Berserker....?}

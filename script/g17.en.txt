@@ -1,0 +1,106 @@
+@17:1
+E <1a 22>{That's one well-made costume.<04 1e> Huh?<04 1e> It's real?}<08>
+@17:2
+E <1a 2b>{Waah, kidnappers!}<08>
+@17:3
+E <1a 20>{We call this planet Farworld.}<08>
+@17:4
+E <1a 1e>{Lately some weird robot-like things have been snatching people. That wouldn't be you lot, would it?}<08>
+@17:5
+E <1a 2c><11 01>E<01>e<01>k<01>!<02><11 00>Y<01><11 01>i<01>k<01>e<01>s<01>!<01>!<01><11 00><08>
+@17:6
+E <1a 22>{You know the legendary Earth?}<08><0c>{I'd love to go there.}<08>
+@17:7
+E <1a 20>{Is that the fashion on your planet?}<08>
+@17:8
+E <1a 20>{If there's something you want to know, why not try the university?}<08>
+@17:9
+E <1a 20>{I'd love to make a movie about your exploits!}<08>
+@17:10
+E <1a 1e>{If I made Cyber Knight toys, they'd sell like crazy and I'd make a fortune. Wahaha!}<08>
+@17:11
+E <1a 1e>{No, I don't feel any wish to go to Earth. This planet is our home, after all.}<08>
+@17:12
+E <1a 22>{I'm sorry for the rude things I said last time.}<08>
+@17:13
+E <1a 2c><11 01>E<01>e<01>k<01>!<01> <01>S<01>i<01>g<01>n<01> <01>i<01>t<01>!<01><11 00><08>
+@17:14
+E <1a 22>{Come visit again if you get the chance.}<08>
+@17:15
+E <1a 22>{Why not just settle down on this planet?}<08>
+@17:16
+E <1a 1e>{Mentana? Hmm, I've heard the name, but...<04 1e> I don't really know.}<08>
+@17:18
+E <1a 28>{I am currently on duty, sir.}<08>
+@17:20
+E <1a 24>{<10 3c>: If you have the time, you should meet the President. That man was a student of mine.}<08>
+@17:21
+E <1a 1e>{<10 3c>: I'm keeping busy with my research, as hale as ever. Wahaha!}<08>
+@17:22
+E <1b 01><1a 25>{<10 2d>: If this Mentana really exists, maybe it could send us back to our own world.}<08><1a 1c>{<10 1f>: But where would we go to meet it?}<08>
+@17:23
+E <19 24>{<10 3c>: If anything comes up, come and see me again. In the meantime I'll go back through the records concerning Mentana.}<08>
+@17:25
+E <1a 1e>{"Your name?<04 3c> <10 1f>, is it?"}<08><0c>{"I have a friend called Happy <10 1f>, you know."}<08>
+@17:26
+E <1a 2a>{Welcome, travelers from afar.}<08>
+@17:27
+E <1a 2b>{You are most welcome here.}<08>
+@17:28
+E <1a 2a>{We are friends.}<08>
+@17:29
+E <1a 20>{"Please, let me shake your hand...}<08><02>{Ow ow ow, you're breaking my fingers!"}<1a 29>{<10 1f>: Oops, sorry.}<08>
+@17:30
+E <1a 20>{"It's been a while, let's shake hands...}<08><02>{Ah, don't step on my foot!"}<1a 29>{<10 1f>: Sorry, again.}<08>
+@17:31
+E <1a 24>{<10 3d>: Word has just come in that there has been another attack by the mystery robots.}<08><0c>{<10 3d>: Our science is no match for them. Please, defeat those things for us!}<08>
+@17:32
+E <1a 24>{<10 3d>: Thank you. Thanks to you, peace has returned to this planet. We are grateful.}<08><0c>{<10 3d>: Hm?<04 1e> You want to get back to Earth soon?<04 1e> Of course, of course.}<08><0c>{<10 3d>: But I'm sorry to say we have no technology here that could take you all the way to Earth.}<08><0c>{<10 3d>: This is something I heard from the Traders, but they say there are aliens called the Seekran who have a very advanced civilization.}<08><0c>{<10 3d>: They might be able to do something for you.}<08><0c>{<10 3d>:<07 10> ...Only...<07 ff> I hear that contact with them has been cut off lately...}<08>
+@17:33
+E <1a 1e>{<10 3e>: Have you met Professor Sokolov at the university?}<08><0c>{<10 3e>: He is the greatest genius on this planet, and my husband's old teacher, don't you know. Ohohoho!}<08>
+@17:34
+E <1a 24>{<10 3e>: You are leaving us? How lonely it will be. Do come again, won't you? Ohohoho!}<08>
+@17:35
+E <1a 1f>{<10 1e>: So this is the Europa. She's really gone to ruin.}<08>
+@17:36
+E <1a 22>{<10 28>: Vind, you're up.}<08><19 1f>{<10 2c>: If there's a Monopole Coil, it'll be in the engine room.}<08><0c>{<10 2c>: Let's look for the engine room.}<08>
+@17:37
+E <1a 23>{<10 1f>: An old model of video deck.}<08>
+@17:39
+E <1a 23>{<10 1f>: Looks like this ship's bridge.}<08>
+@17:40
+E <1a 25>{<10 2c>: Here it is! A Monopole Coil! Let's take it back to the ship right away and repair the Jump Generator.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Monopole Coil!}<08><07 00><1b 01><11 00>
+@17:41
+E <1a 25>{<10 1f>: Is this a Monopole Coil? I can't really tell. If Vind were here we'd know something...}<08>
+@17:42
+E <1a 25>{<10 2c>: No good! This coil is broken! It's useless. Let's look for another.}<08>
+@17:43
+E <1a 24>{An old, faded photograph is lying here. It shows a beautiful woman and a handsome man. There is writing on the back.}<08><1a 2d><0e 06>To Eileen<02> with love<02>   - Rudger<08>
+@17:45
+E <1a 24>{"Halt! This is the official residence of the President of Farworld, no less!"}<08><0c>{"A suspicious bunch. I can't just let you through!"}<08><1a 2b><11 16><06 2f>.... ....<0d f7>         <0d f7><06 2f>.... ....<0d f7>         <0d f7><11 06>
+@17:46
+E <1b 01><19 24><11 00>{"Yes, hello? I've just caught some suspicious types and I'm<07 14> arresting...<07 ff>}<1a 2b>!!!!!!!!!<0d f7>         <0d f7><04 3c><1b 01><19 24>{"Huh? <04 3c>Let them through?<04 14> Direct orders from the President himself...?<04 0a> Yes, sir. Understood."}<08>
+@17:47
+E <0c>{"My apologies. Please go on through. The President is expecting you."}
+@17:50
+E <1a 24>{<10 3c>: I am Professor Sokolov of Farworld University. I teach history here.}<08><0c>{<10 3c>: Our ancestors came here 250 years ago from Mother Earth, aboard the emigrant ship Europa.}<08><1a 25>{<10 1e>: The Europa was supposed to have gone missing in a misjump 250 years ago... To think she made it all the way out here.}<08><1b 01><19 24>{<10 3c>: The Europa's landing site is in the forest north of this town. She has been left sitting there to this day.}<08><0c>{<10 3c>: Who knows, the Europa's parts might be of use in repairing your starship.}<08><0c>{<10 3c>: Ah, yes. Let me give you this Star Map.}<08><0c>{<10 3c>: I bought it from aliens called the Traders, who drop by this planet every so often.}<08><0c>{<10 3c>: It's a chart showing the names and positions of the 26 star systems in this neighborhood. It should serve you well on your journey.}<08><1b 00>
+@17:51
+E <11 02><1a 29><07 01><06 1b>{Got the Star Map}<08><1b 00><11 00><07 ff><1a 1f>{<10 1f>: This is a precious thing. Thank you very much.}<08>
+@17:53
+E <1a 24>{<10 3c>: It is said that the great Mentana guided our ancestors to this Farworld.}<08><1a 23>{<10 1e>: What is Mentana?}<08><19 24>{<10 3c>: A great, godlike being, so they say, though no one has ever seen it.}<08><0c>{<10 3c>: But it has powers that transcend time and space, and the story goes that it saved the crippled Europa and led her to this planet.}<08>
+@17:56
+E <1a 24>{<10 3c>: Ah, back again! I've been turning the old records upside down since we spoke. I found a fascinating one.}<08><0c>{<10 3c>: Before the Europa came to Farworld, she discovered a jungle-covered planet in the Kugel system.}<08><0c>{<10 3c>: So they sent down a shuttle to survey it, the record says.}<08><0c>{<10 3c>: But the shuttle crashed... The crew went missing. And on top of that...}<08><0c>{<10 3c>: They learned the planet was crawling with dangerous dinosaurs, and the Europa gave up on landing.}<08><0c>{<10 3c>: Well?<04 1e> Fascinating, isn't it?}<08><1a 1f>{<10 1f>:<07 0f> Um...<07 06> did you find out anything about Mentana?<07 ff>}<08><19 24>{<10 3c>: Oh, that's right. No, I haven't learned a thing on that front yet. Wahaha!}<08>
+@17:59
+E <1a 24>{<10 3d>: Welcome to Farworld. We are glad to have you. I am Roland, the President.}<08><1a 21>{<10 1f>: You people are Earthlings, aren't you?}<08><19 24>{<10 3d>: We are. We are the descendants of Earthlings who made an emergency landing on this planet 250 years ago.}<08><0c>{<10 3d>: I do apologize for the gatekeeper's rudeness.}<08><0c>{<10 3d>: He mistook you for Invader Robots.}<08><0c>{<10 3d>: Lately, suspicious robots have been appearing on this planet. A great many of our people have gone missing.}<08><0c>{<10 3d>: There is even a rumor of a robot base in the southern hemisphere. It has us at our wits' end...}<08>
+@17:61
+E <1a 24>{<10 3d>: How is it going?<04 28> Does it look like you can get back to Earth?}<08><0c>{<10 3d>: The legend of Mentana, you say. I heard it long ago.}<08><0c>{<10 3d>: To meet Mentana you need an ancient treasure, or something... Gather that which was split in four, or something...}<08>
+@17:62
+E <1a 25>{<10 1f>: The disc we found on the jungle planet should probably work in this. Let's try it.}<08><1a 2e><07 01><0d 03>#<0d 05>=<0d 04>*<0d 08>%<02><0d 01>+<0d 02>#<0d 08>=<0d 03>*<02><0d 06>%<0d 04>#<0d 03>+<0d 04>=<02><0d 02>*<0d 03>%<0d 03>#<0d 06>+<02><0c><02><02><0d 02>=<0d 04>*<0d 03>#<0d 06>%<02><0d 03>+<0d 06>=<0d 04>#<0d 08>*<02><0d 06>%<0d 05>+<0d 03>#<0d 04>=<02><0d 01>*<0d 03>#<0d 08>%<0d 03>+<02><0c><07 ff>{A man's face appears on the monitor screen.}<08><0c>{"Shuttle 201, log of Captain Rudger L..."}<08><0c>{"The shock of the crash all but destroyed the shuttle. The only thing that came through intact is this video camera. I intend to keep recording for as long as the battery holds out."}<08><0c>{"Only 20 of us survived the crash. We have no weapons. To stay alive on this planet, we will have to go back to living like primitive man."}<1c 04><02>{"Rescue from the Europa is hopeless. I wonder if Eileen is well. Has the baby been born yet...?"}<08><0c>{"We have found a strange Monument in the jungle. Something like writing is carved into its surface. Who could have built it...?"}<1c 04><02>{"I will use the last of the battery to record the Monument's writing on this disc. I only hope it will be of use to someone..."}<08><0c>{The Monument appears on the screen!}<08><19 25>{<10 1f>: It's the Monument before it was destroyed! The writing on its surface is clear enough to read.}<08><0c>{<10 1f>: Rudger. The record you left behind has given us a vital clue. Thank you...}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Got the Monument 2 Data!}<08><07 00><1b 01><11 00><1b 00><1a 1e>{<06 39><10 30>:<06 39> Swordfish here.}<08><0c>{<10 30>: Please bring that data back to the Swordfish.}<08><1a 23>{<10 1f>: Roger! Returning at once.}<08>
+@17:64
+E <1a 23>{<10 1f>: This is the enemy's nerve center!}<08>
+@17:65
+E <1a 25>{<10 1f>: Somewhere there has to be a nerve center sending orders to the robots. If we can destroy that...}<08>
+@17:66
+E <1a 1f>{Destroyed the enemy's nerve center!}<08><0c>{<10 1f>: Mission complete. Returning to the Swordfish.}<08>
+@17:67
+E <1b 00><1a 1e>{<06 39><10 30>:<06 39> Swordfish here.}<08><0c>{<10 30>: Please bring that data back to the Swordfish.}<08><1a 23>{<10 1f>: Roger! Returning at once.}<08>

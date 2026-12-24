@@ -1,0 +1,22 @@
+@22:1
+E <1a 20><07 0a>{<10 45>: Mutter... mutter...}<08>
+@22:2
+E <1a 22><07 0a>{<10 45>: Mutter.... mutter....}<08>
+@22:3
+E <1a 22>{<10 46>: Big Bang....}<08><0c>{<10 46>: Expansion....}<08><0c>{<10 46>: Contraction....}<08><0c>{<10 46>: Horizon....}<08><0c>{<10 46>: Redshift....}<08><0c>{<10 46>: Mutter mutter mutter....}<08>
+@22:4
+E <1a 23>{<10 46>: Fluctuation....}<08><0c>{<10 46>: Fractal....}<08><0c>{<10 46>: Fuzzy....}<08><0c>{<10 46>: Holon....}<08><0c>{<10 46>: Entropy....}<08><0c>{<10 46>: Mutter mutter mutter....}<08>
+@22:5
+E <1a 22>{<10 46>: Signifier and signified....}<08><0c>{<10 46>: Langue and parole....}<08><0c>{<10 46>: Ecriture and discours..}<08><0c>{<10 46>: Parano and schizo....}<08><0c>{<10 46>: Tree and rhizome....}<08><0c>{<10 46>: Mutter mutter mutter....}<08>
+@22:6
+E <1a 23>{<10 46>: Imaginary numbers....}<08><0c>{<10 46>: Natural numbers....}<08><0c>{<10 46>: Logarithms....}<08><0c>{<10 46>: Irrational numbers....}<08><0c>{<10 46>: Squeeze numbers....}<08><0c>{<10 46>: Mutter mutter mutter....}<08>
+@22:7
+E <1a 22>{<10 46>: Do not....}<08><0c>{<10 46>: disturb....}<08><0c>{<10 46>: my meditation....}<08><0c>{<10 46>: The Pyroworm....}<08><0c>{<10 46>: is beyond....}<08><0c>{<10 46>: the lava pool....}<08>
+@22:8
+E <1a 23>{<10 46>: Photon....}<08><0c>{<10 46>: Gluon....}<08><0c>{<10 46>: Weak boson....}<08><0c>{<10 46>: Graviton....}<08><0c>{<10 46>: Hypercharge....}<08><0c>{<10 46>: Mutter mutter mutter....}<08>
+@22:9
+E <1a 22>{<10 46>: Organic life....}<08><0c>{<10 46>: Inorganic life....}<08><0c>{<10 46>: Life with form....}<08><0c>{<10 46>: Life without form....}<08><0c>{<10 46>: And Mentana....}<08><0c>{<10 46>: Mutter mutter mutter....}<08>
+@22:10
+E <1a 23>{<10 46>: Mentana is....}<08><0c>{<10 46>: of all....}<08><0c>{<10 46>: life....}<08><0c>{<10 46>: the creator....}<08><0c>{<10 46>: Most likely....}<08><0c>{<10 46>: the Berserkers too....}<08><0c>{<10 46>: Mentana....}<08><0c>{<10 46>: brought them forth....}<08><0c>{<10 46>: Mentana's....}<08><0c>{<10 46>: thoughts....}<08><0c>{<10 46>: to us....}<08><0c>{<10 46>: are unfathomable....}<08>
+@22:12
+E <1a 29>{Defeated the Pyroworm!}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Obtained the Pyroworm Fang!}<08><07 00><1b 01><11 00>

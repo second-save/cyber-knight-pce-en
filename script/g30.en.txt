@@ -1,0 +1,25 @@
+@G:30
+@30:1
+E <1a 23>{<10 1f>: That's a pretty deep hole....}<08>
+@30:2
+E <1a 28>{<10 4e>: Hmph, outsiders.}<08>
+@30:3
+E <1a 20>{<10 4e>: We have no interest in the outside world.}<08>
+@30:4
+E <1a 22>{<10 4e>: Ahh, so bored, so bored.}<08>
+@30:5
+E <1a 22>{<10 4e>: I detest barbaric fighting.}<08>
+@30:6
+E <1a 22>{<10 4e>: When your business is done, leave.}<08>
+@30:7
+E <1a 2e>{<10 4e>: We are a peaceful and bored people.}<08><0c>{<10 4e>: But long, long ago, a group who could not bear life here on Galais emigrated in search of a new world.}<08>
+@30:8
+E <1a 1f>{<10 1f>: We've met those people!}<08><0c>{<10 1f>: They're in serious trouble right now.}<08><0c>{<10 1f>: Won't you lend us your help to revive the artificial sun?}<08><19 2e>{<10 4e>: What?<04 28> The artificial sun can no longer be controlled, and their descendants are on the verge of extinction?<04 28> That will not do. We cannot abandon our kin.}<08><0c>{<10 4e>: But we cannot help with fighting....<04 1e> Take this Black Globe data and hurry back.}<08><11 02><1b 00><1a 1c><07 01><06 1b>{Obtained the Black Globe Data!}<08><07 00><1b 01><11 00>
+@30:9
+E <1a 24>{<10 4e>: We are an aged race.}<08><0c>{<10 4e>: Barbaric fighting, and the making of new things, we shall leave to young races like you.}<08>
+@30:10
+E <1a 1e>{<10 4e>: We shall enjoy our eternal boredom here on Galais.}<08>
+@30:11
+E <1a 20>{<10 4e>: Boredom is wonderful!}<08>
+@30:12
+E <1a 22>{<10 4e>: The Gordic are barbarians.}<08><0c>{<10 4e>: The killing machines are barbarians too.}<08><0c>{<10 4e>: All who bear arms are barbarians.}<08>
